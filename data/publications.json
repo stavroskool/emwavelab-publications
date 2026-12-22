@@ -1,0 +1,4404 @@
+{
+  "source": "OpenAlex",
+  "authors": [
+    {
+      "key": "koulouridis",
+      "name": "Stavros Koulouridis",
+      "openalex": "A5080284284",
+      "orcid": "0000-0002-6102-7798"
+    },
+    {
+      "key": "asimonis",
+      "name": "Stylianos (Stelios) D. Asimonis",
+      "openalex": "A5055356608",
+      "orcid": "0000-0001-6296-7119"
+    }
+  ],
+  "retrievedWorks": {
+    "koulouridis": 127,
+    "asimonis": 74
+  },
+  "excludedTypes": [
+    "dissertation"
+  ],
+  "retrievedAt": "2026-12-22T17:13:42+00:00",
+  "totalWorks": 199,
+  "publications": [
+    {
+      "id": "https://openalex.org/W7225432974",
+      "doi": "https://doi.org/10.48550/arxiv.2611.08331",
+      "doiKey": "10.48550/arxiv.2611.08331",
+      "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
+      "date": "2026-11-05",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "preprint",
+      "typeLabel": "Preprint",
+      "venue": "arXiv",
+      "url": "https://doi.org/10.48550/arxiv.2611.08331",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Christos Tselios",
+        "Dimitrios Tyrovolas",
+        "Ilias Politis",
+        "George K. Karagiannidis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7225394138",
+      "doi": "https://doi.org/10.48550/arxiv.2611.07954",
+      "doiKey": "10.48550/arxiv.2611.07954",
+      "title": "Phase-Matched Design of Pinching-Antenna Elements on a 60-GHz Dielectric Rod Waveguide",
+      "date": "2026-11-05",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "preprint",
+      "typeLabel": "Preprint",
+      "venue": "arXiv",
+      "url": "https://doi.org/10.48550/arxiv.2611.07954",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Dimitrios Tyrovolas",
+        "Spyridon Nektarios Daskalakis",
+        "Nikos C. Sagias",
+        "D. Lynch",
+        "George K. Karagiannidis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7223383027",
+      "doi": "https://doi.org/10.48550/arxiv.2610.30906",
+      "doiKey": "10.48550/arxiv.2610.30906",
+      "title": "Electromagnetic Modeling of Deformation-Based Pinching Antennas",
+      "date": "2026-10-22",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "preprint",
+      "typeLabel": "Preprint",
+      "venue": "arXiv",
+      "url": "https://doi.org/10.48550/arxiv.2610.30906",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Nikos C. Sagias",
+        "Ke Guan",
+        "George K. Karagiannidis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7211924726",
+      "doi": "https://doi.org/10.3390/technologies14090564",
+      "doiKey": "10.3390/technologies14090564",
+      "title": "SHAPRP: A SHAP-Guided Framework for Efficient RSS Estimation in 5G/B5G Networks",
+      "date": "2026-09-08",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Technologies",
+      "url": "https://doi.org/10.3390/technologies14090564",
+      "authors": [
+        "Vasileios P. Rekkas",
+        "Sotirios P. Sotiroudis",
+        "George V. Tsoulos",
+        "Stavros Koulouridis",
+        "Zaharias D. Zaharis",
+        "M. A. Matin",
+        "Panagiotis G. Sarigiannidis",
+        "George K. Karagiannidis",
+        "Christos George Christodoulou",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7234912223",
+      "doi": "https://doi.org/10.1109/eiect71327.2026.11771578",
+      "doiKey": "10.1109/eiect71327.2026.11771578",
+      "title": "Phase Modeling for Quantization Errors in UAV-mounted RIS Networks",
+      "date": "2026-09-01",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Electronic Information Engineering and Computer Technology (EIECT)",
+      "url": "https://doi.org/10.1109/eiect71327.2026.11771578",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Sotiris A. Tegos",
+        "Kunrui Cao",
+        "Yue Xiao",
+        "Nikos C. Sagias",
+        "Stylianos D. Asimonis",
+        "Christos Liaskos",
+        "George K. Karagiannidis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7172295696",
+      "doi": "https://doi.org/10.1109/jmw.2026.3710607",
+      "doiKey": "10.1109/jmw.2026.3710607",
+      "title": "Wideband (2:1) Phase Shifter for Reconfigurable Intelligent Surfaces With Linear Phase Control",
+      "date": "2026-08-03",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Journal of Microwaves",
+      "url": "https://doi.org/10.1109/jmw.2026.3710607",
+      "authors": [
+        "Tatiana Valera",
+        "Stavros Koulouridis",
+        "Michail O. Anastasiadis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7223096967",
+      "doi": "https://doi.org/10.1109/ap-s/usnc-ursi60190.2026.11734038",
+      "doiKey": "10.1109/ap-s/usnc-ursi60190.2026.11734038",
+      "title": "1-Bit mm-Wave Reconfigurable Intelligent Surface with Reduced Phase Error",
+      "date": "2026-07-01",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/ap-s/usnc-ursi60190.2026.11734038",
+      "authors": [
+        "Tatiana Valera",
+        "Michail O. Anastasiadis",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7204114704",
+      "doi": "https://doi.org/10.1109/csndsp68462.2026.11654488",
+      "doiKey": "10.1109/csndsp68462.2026.11654488",
+      "title": "Intersymbol Interference-Free Nyquist Pulse Shaping Using Quadratic Bézier Curves",
+      "date": "2026-07-01",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Symposium on Communication Systems, Networks and Digital Signal Processing (CSNDSP)",
+      "url": "https://doi.org/10.1109/csndsp68462.2026.11654488",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Shayan Majumder",
+        "Spyridon Nektarios Daskalakis",
+        "George K. Karagiannidis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7204085407",
+      "doi": "https://doi.org/10.1109/csndsp68462.2026.11654400",
+      "doiKey": "10.1109/csndsp68462.2026.11654400",
+      "title": "ZeroScatter-LoRa: Microcontrollers are RFIDs",
+      "date": "2026-07-01",
+      "year": 2026,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Symposium on Communication Systems, Networks and Digital Signal Processing (CSNDSP)",
+      "url": "https://doi.org/10.1109/csndsp68462.2026.11654400",
+      "authors": [
+        "Shayan Majumder",
+        "Matthew S. Reynolds",
+        "Stylianos D. Asimonis",
+        "Sandeep Joshi",
+        "George Goussetis",
+        "Spyridon Nektarios Daskalakis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7171624446",
+      "doi": "https://doi.org/10.1109/imsrfsa70221.2026.11624181",
+      "doiKey": "10.1109/imsrfsa70221.2026.11624181",
+      "title": "All-Digital CSS Ambient Backscatter with 17.6 μW Power Consumption and a MISO Receiver",
+      "date": "2026-06-01",
+      "year": 2026,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "",
+      "url": "https://doi.org/10.1109/imsrfsa70221.2026.11624181",
+      "authors": [
+        "Shayan Majumder",
+        "Charles Lohr",
+        "Julian Birk",
+        "Manos M. Tentzeris",
+        "George Goussetis",
+        "Stylianos D. Asimonis",
+        "Spyridon Nektarios Daskalakis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416440124",
+      "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586645",
+      "doiKey": "10.1109/iccworkshops63917.2026.11586645",
+      "title": "Ergodic Rate Analysis of Two-State Pinching-Antenna Systems",
+      "date": "2026-05-24",
+      "year": 2026,
+      "citedBy": 9,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE International Conference on Communications workshops",
+      "url": "https://doi.org/10.1109/iccworkshops63917.2026.11586645",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Sotiris A. Tegos",
+        "Yue Xiao",
+        "Panagiotis D. Diamantoulakis",
+        "Sotiris Ioannidis",
+        "Christos Liaskos",
+        "George K. Karagiannidis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7155404922",
+      "doi": "https://doi.org/10.1109/ojap.2026.3686894",
+      "doiKey": "10.1109/ojap.2026.3686894",
+      "title": "A Hybrid Multilayered Slot Array Antenna-Cavity Backed and Fed by Substrate-Integrated Groove Gap Waveguide (SIGGW) Network",
+      "date": "2026-04-23",
+      "year": 2026,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of Antennas and Propagation",
+      "url": "https://doi.org/10.1109/ojap.2026.3686894",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202213598",
+      "doi": "https://doi.org/10.23919/eucap68105.2026.11612510",
+      "doiKey": "10.23919/eucap68105.2026.11612510",
+      "title": "Single-Feed Circularly Polarized Super Realized Gain Antenna",
+      "date": "2026-04-01",
+      "year": 2026,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612510",
+      "authors": [
+        "Georgia Psychogiou",
+        "D. Lynch",
+        "Spyridon Nektarios Daskalakis",
+        "Manos M. Tentzeris",
+        "George Goussetis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202202603",
+      "doi": "https://doi.org/10.23919/eucap68105.2026.11612660",
+      "doiKey": "10.23919/eucap68105.2026.11612660",
+      "title": "Hybrid Physics-Informed Neural Network for Channel Estimation in RIS-Enabled mmWave Channels",
+      "date": "2026-04-01",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612660",
+      "authors": [
+        "Lazaros Alexios Iliadis",
+        "Stavros Koulouridis",
+        "Sotirios P. Sotiroudis",
+        "Zaharias D. Zaharis",
+        "Christos George Christodoulou",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202188547",
+      "doi": "https://doi.org/10.23919/eucap68105.2026.11612379",
+      "doiKey": "10.23919/eucap68105.2026.11612379",
+      "title": "NoLoRa: Ultra-Low-Power LoRa Transmissions Without Active Radios for Battery-Free Devices",
+      "date": "2026-04-01",
+      "year": 2026,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612379",
+      "authors": [
+        "Shayan Majumder",
+        "Julian Birk",
+        "Charles Lohr",
+        "George Goussetis",
+        "Stylianos D. Asimonis",
+        "Spyridon Nektarios Daskalakis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160437582",
+      "doi": "https://doi.org/10.1109/iwat66946.2026.11501896",
+      "doiKey": "10.1109/iwat66946.2026.11501896",
+      "title": "Non-Uniform Patch Antenna Array with Feeding Network for 5G/6G mm-Wave Applications",
+      "date": "2026-03-25",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat66946.2026.11501896",
+      "authors": [
+        "Tzouras Hlias",
+        "Sotirios K. Goudos",
+        "Spyridon Grigoriadis",
+        "Dimitrios C. Tzarouchis",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7131643365",
+      "doi": "https://doi.org/10.1109/jiot.2026.3668307",
+      "doiKey": "10.1109/jiot.2026.3668307",
+      "title": "How Many Pinching Antennas Are Enough?",
+      "date": "2026-02-26",
+      "year": 2026,
+      "citedBy": 18,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Internet of Things Journal",
+      "url": "https://doi.org/10.1109/jiot.2026.3668307",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Sotiris A. Tegos",
+        "Yue Xiao",
+        "Panagiotis D. Diamantoulakis",
+        "Sotiris Ioannidis",
+        "Christos Liaskos",
+        "George K. Karagiannidis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7164318617",
+      "doi": "https://doi.org/10.23919/nrsm68586.2026.11550968",
+      "doiKey": "10.23919/nrsm68586.2026.11550968",
+      "title": "Wideband, 1-bit and Low-Phase Error Reconfigurable Inteligent Surface for 5G/6G Communications",
+      "date": "2026-01-06",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "conference-abstract",
+      "typeLabel": "Conference abstract",
+      "venue": "United States National Committee of URSI National Radio Science Meeting",
+      "url": "https://doi.org/10.23919/nrsm68586.2026.11550968",
+      "authors": [
+        "Tatiana Valera",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7223120448",
+      "doi": "https://doi.org/10.1109/tmag.2026.3745293",
+      "doiKey": "10.1109/tmag.2026.3745293",
+      "title": "Optimized Multi-Coil Design for Uniform Magnetic Field Generation in Bioelectromagnetic Studies",
+      "date": "2026-01-01",
+      "year": 2026,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Magnetics",
+      "url": "https://doi.org/10.1109/tmag.2026.3745293",
+      "authors": [
+        "Charalampos Papadopoulos",
+        "Georgios Pampalakis",
+        "Eleni Zingkou",
+        "Georgia Sotiropoulou",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7155092238",
+      "doi": "https://doi.org/10.1109/twc.2026.3760095",
+      "doiKey": "10.1109/twc.2026.3760095",
+      "title": "Quantized Zero-Energy RIS: Residual Phase Modeling and Outage Analysis",
+      "date": "2026-01-01",
+      "year": 2026,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Wireless Communications",
+      "url": "https://doi.org/10.1109/twc.2026.3760095",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Sotiris A. Tegos",
+        "Kunrui Cao",
+        "Yue Xiao",
+        "Panagiotis D. Diamantoulakis",
+        "Nikos C. Sagias",
+        "Stylianos D. Asimonis",
+        "Christos Liaskos",
+        "George K. Karagiannidis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7108450844",
+      "doi": "https://doi.org/10.1109/ojap.2025.3639589",
+      "doiKey": "10.1109/ojap.2025.3639589",
+      "title": "Stacked Rotman Lenses for Dual Band Beamforming",
+      "date": "2025-12-04",
+      "year": 2025,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of Antennas and Propagation",
+      "url": "https://doi.org/10.1109/ojap.2025.3639589",
+      "authors": [
+        "Muhammad Mubasshir Hossain",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4417053081",
+      "doi": "https://doi.org/10.1109/rfid-ta63091.2025.11265849",
+      "doiKey": "10.1109/rfid-ta63091.2025.11265849",
+      "title": "Steerable Low-Complexity Antenna Array with Super-Realized Gain",
+      "date": "2025-10-28",
+      "year": 2025,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE International Conference on RFID Technology and Applications (RFID-TA)",
+      "url": "https://doi.org/10.1109/rfid-ta63091.2025.11265849",
+      "authors": [
+        "D. Lynch",
+        "Aaron M. Graham",
+        "Manos M. Tentzeris",
+        "Spyridon Nektarios Daskalakis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412480649",
+      "doi": "https://doi.org/10.3390/telecom6030052",
+      "doiKey": "10.3390/telecom6030052",
+      "title": "Assessment of Electromagnetic Exposure to a Child and a Pregnant Woman Inside an Elevator in Mobile Frequencies",
+      "date": "2025-07-16",
+      "year": 2025,
+      "citedBy": 2,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Telecom",
+      "url": "https://doi.org/10.3390/telecom6030052",
+      "authors": [
+        "Ioanna Karatsi",
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411651519",
+      "doi": "https://doi.org/10.3390/s25133943",
+      "doiKey": "10.3390/s25133943",
+      "title": "Planar Electrically Large Structures of Carbon Nanotube Films with High Absorption and Shielding Performance in X-Band",
+      "date": "2025-06-25",
+      "year": 2025,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Sensors",
+      "url": "https://doi.org/10.3390/s25133943",
+      "authors": [
+        "Apostolos I. Sotiropoulos",
+        "Athanasios Masouras",
+        "Hristos T. Anastassiu",
+        "Vassilis Kostopoulos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412560637",
+      "doi": "https://doi.org/10.1109/mocast65744.2025.11083901",
+      "doiKey": "10.1109/mocast65744.2025.11083901",
+      "title": "Two-Layered Ultra-Wideband and High-Gain Metamaterial Antenna for 5G Ka-Band Applications Using the Mountain Gazelle Optimizer",
+      "date": "2025-06-11",
+      "year": 2025,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Modern Circuits and Systems Technologies",
+      "url": "https://doi.org/10.1109/mocast65744.2025.11083901",
+      "authors": [
+        "Georgios Korompilis",
+        "Tzouras Hlias",
+        "Achilles D. Boursianis",
+        "Panagiotis G. Sarigiannidis",
+        "Stavros Koulouridis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409426809",
+      "doi": "https://doi.org/10.1109/tmtt.2025.3555848",
+      "doiKey": "10.1109/tmtt.2025.3555848",
+      "title": "A Highly Efficient, Scalable, Tetra-Band Metamaterial-Based Ambient RF Energy Harvester",
+      "date": "2025-04-14",
+      "year": 2025,
+      "citedBy": 17,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "url": "https://doi.org/10.1109/tmtt.2025.3555848",
+      "authors": [
+        "Aaron M. Graham",
+        "Spyridon Nektarios Daskalakis",
+        "Vincent Fusco",
+        "Manos M. Tentzeris",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410582159",
+      "doi": "https://doi.org/10.23919/eucap63536.2025.10999261",
+      "doiKey": "10.23919/eucap63536.2025.10999261",
+      "title": "Compact Meandered Dipole Array Presenting Super-Realized Gain",
+      "date": "2025-03-30",
+      "year": 2025,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap63536.2025.10999261",
+      "authors": [
+        "D. Lynch",
+        "Mengran Zhao",
+        "Aaron M. Graham",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410582115",
+      "doi": "https://doi.org/10.23919/eucap63536.2025.10999339",
+      "doiKey": "10.23919/eucap63536.2025.10999339",
+      "title": "Four-Element Metamaterial Antenna with Wide Bandwidth for mm-Wave 5G MIMO Applications",
+      "date": "2025-03-30",
+      "year": 2025,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap63536.2025.10999339",
+      "authors": [
+        "Tzouras Hlias",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4408793012",
+      "doi": "https://doi.org/10.1109/iwat64079.2025.10931225",
+      "doiKey": "10.1109/iwat64079.2025.10931225",
+      "title": "mm-Wave Metamaterial Antenna Design with Superstrate for B5G FR3 Bands Using Osprey Optimization Algorithm",
+      "date": "2025-02-19",
+      "year": 2025,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat64079.2025.10931225",
+      "authors": [
+        "Vasileios P. Rekkas",
+        "Achilles D. Boursianis",
+        "Stavros Koulouridis",
+        "Zaharias D. Zaharis",
+        "Christos George Christodoulou",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4408200812",
+      "doi": "https://doi.org/10.23919/usnc-ursinrsm66067.2025.10907023",
+      "doiKey": "10.23919/usnc-ursinrsm66067.2025.10907023",
+      "title": "Tomographic 3D Imaging for UAV Lunar Penetrating Radar Using Geometric Optics",
+      "date": "2025-01-07",
+      "year": 2025,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "United States National Committee of URSI National Radio Science Meeting",
+      "url": "https://doi.org/10.23919/usnc-ursinrsm66067.2025.10907023",
+      "authors": [
+        "Tatiana Valera",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406610429",
+      "doi": "https://doi.org/10.1109/access.2025.3532021",
+      "doiKey": "10.1109/access.2025.3532021",
+      "title": "A mm-Wave 5G Double Slot Array Antenna Based on Gap Waveguide Technology and Glide Symmetries",
+      "date": "2025-01-01",
+      "year": 2025,
+      "citedBy": 6,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/access.2025.3532021",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4408329558",
+      "doi": "https://doi.org/10.5802/crphys.208",
+      "doiKey": "10.5802/crphys.208",
+      "title": "Implantable Tx–Rx wireless systems. An overview of their efficiency analysis through scattering matrix formalism",
+      "date": "2024-12-19",
+      "year": 2024,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Comptes Rendus Physique",
+      "url": "https://doi.org/10.5802/crphys.208",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402972905",
+      "doi": "https://doi.org/10.1016/j.aeue.2024.155545",
+      "doiKey": "10.1016/j.aeue.2024.155545",
+      "title": "Two-layered optimized metamaterial antenna with high gain and wide bandwidth for 5G mm-Wave applications",
+      "date": "2024-09-30",
+      "year": 2024,
+      "citedBy": 11,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "AEU - International Journal of Electronics and Communications",
+      "url": "https://doi.org/10.1016/j.aeue.2024.155545",
+      "authors": [
+        "Ilias Tzouras",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402742391",
+      "doi": "https://doi.org/10.1109/ojap.2024.3466472",
+      "doiKey": "10.1109/ojap.2024.3466472",
+      "title": "A Metallo-Dielectric Groove Gap Waveguide Slotted Array Antenna With Hybrid Glide-Symmetric Holes & “Mushroom”-Type Metasurfaces",
+      "date": "2024-09-23",
+      "year": 2024,
+      "citedBy": 10,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of Antennas and Propagation",
+      "url": "https://doi.org/10.1109/ojap.2024.3466472",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403211038",
+      "doi": "https://doi.org/10.1109/apwc61918.2024.10702012",
+      "doiKey": "10.1109/apwc61918.2024.10702012",
+      "title": "Practical Superdirective and Efficient Rectenna for Low-Power RF Energy Harvesting",
+      "date": "2024-09-02",
+      "year": 2024,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications (APWC)",
+      "url": "https://doi.org/10.1109/apwc61918.2024.10702012",
+      "authors": [
+        "Aaron M. Graham",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401386634",
+      "doi": "https://doi.org/10.1109/tap.2024.3437218",
+      "doiKey": "10.1109/tap.2024.3437218",
+      "title": "Super Realized Gain Antenna Array",
+      "date": "2024-08-07",
+      "year": 2024,
+      "citedBy": 27,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/tap.2024.3437218",
+      "authors": [
+        "D. Lynch",
+        "Manos M. Tentzeris",
+        "Vincent Fusco",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401360112",
+      "doi": "https://doi.org/10.1109/mocast61810.2024.10615393",
+      "doiKey": "10.1109/mocast61810.2024.10615393",
+      "title": "Reconfigurable Intelligent Surfaces: A Brief Review on Design Specifications",
+      "date": "2024-06-26",
+      "year": 2024,
+      "citedBy": 5,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Modern Circuits and Systems Technologies",
+      "url": "https://doi.org/10.1109/mocast61810.2024.10615393",
+      "authors": [
+        "Aikaterini I. Griva",
+        "Achilles D. Boursianis",
+        "Stavros Koulouridis",
+        "Panagiotis G. Sarigiannidis",
+        "George K. Karagiannidis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4398250724",
+      "doi": "https://doi.org/10.1109/iwat57102.2024.10535857",
+      "doiKey": "10.1109/iwat57102.2024.10535857",
+      "title": "Two-layered High Gain and Wide Bandwidth Metamaterial Antenna for 5G mm-Wave Applications Using Multi-Trial Vector-Based Differential Evolution",
+      "date": "2024-04-15",
+      "year": 2024,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat57102.2024.10535857",
+      "authors": [
+        "Tzouras Hlias",
+        "Aikaterini I. Griva",
+        "Georgios Korompilis",
+        "Achilles D. Boursianis",
+        "Sotirios K. Goudos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394860479",
+      "doi": "https://doi.org/10.1109/pacet60398.2024.10497005",
+      "doiKey": "10.1109/pacet60398.2024.10497005",
+      "title": "A two-layered High Gain and Wide Bandwidth Metamaterial Antenna for 5G mm-Wave applications",
+      "date": "2024-03-28",
+      "year": 2024,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Panhellenic Conference on Electronics & Telecommunications (PACET)",
+      "url": "https://doi.org/10.1109/pacet60398.2024.10497005",
+      "authors": [
+        "Tzouras Hlias",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395678952",
+      "doi": "https://doi.org/10.23919/eucap60739.2024.10501525",
+      "doiKey": "10.23919/eucap60739.2024.10501525",
+      "title": "Super-Realized Gain Huygens Antennas",
+      "date": "2024-03-17",
+      "year": 2024,
+      "citedBy": 10,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap60739.2024.10501525",
+      "authors": [
+        "D. Lynch",
+        "Vincent Fusco",
+        "Manos M. Tentzeris",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395678876",
+      "doi": "https://doi.org/10.23919/eucap60739.2024.10501099",
+      "doiKey": "10.23919/eucap60739.2024.10501099",
+      "title": "A Two-Port Metamaterial Antenna for mm-Wave 5G MIMO Applications with Εnhanced Bandwidth and Gain",
+      "date": "2024-03-17",
+      "year": 2024,
+      "citedBy": 5,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap60739.2024.10501099",
+      "authors": [
+        "Tzouras Hlias",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395662322",
+      "doi": "https://doi.org/10.23919/eucap60739.2024.10501430",
+      "doiKey": "10.23919/eucap60739.2024.10501430",
+      "title": "Low-Profile Super-Realised Gain Antennas",
+      "date": "2024-03-17",
+      "year": 2024,
+      "citedBy": 7,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap60739.2024.10501430",
+      "authors": [
+        "James Moore",
+        "Aaron M. Graham",
+        "Manos M. Tentzeris",
+        "Vincent Fusco",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395661990",
+      "doi": "https://doi.org/10.23919/eucap60739.2024.10501731",
+      "doiKey": "10.23919/eucap60739.2024.10501731",
+      "title": "Ridge Gap Waveguide Implementation with a 3D Glide Symmetric Holey Metasurface for Slotted Antenna Array Feeding",
+      "date": "2024-03-17",
+      "year": 2024,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap60739.2024.10501731",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392567300",
+      "doi": "https://doi.org/10.1109/lawp.2024.3374578",
+      "doiKey": "10.1109/lawp.2024.3374578",
+      "title": "Simple Wideband Circularly Polarized Tightly Coupled Dipole Array",
+      "date": "2024-03-07",
+      "year": 2024,
+      "citedBy": 12,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2024.3374578",
+      "authors": [
+        "Muhammad Mubasshir Hossain",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4393036449",
+      "doi": "https://doi.org/10.23919/usnc-ursinrsm60317.2024.10464591",
+      "doiKey": "10.23919/usnc-ursinrsm60317.2024.10464591",
+      "title": "Wideband Circularly Polarized Array Using Tightly Coupled Dipole Array Theory",
+      "date": "2024-01-09",
+      "year": 2024,
+      "citedBy": 0,
+      "type": "conference-abstract",
+      "typeLabel": "Conference abstract",
+      "venue": "United States National Committee of URSI National Radio Science Meeting",
+      "url": "https://doi.org/10.23919/usnc-ursinrsm60317.2024.10464591",
+      "authors": [
+        "Muhammad Mubasshir Hossain",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4393028758",
+      "doi": "https://doi.org/10.23919/usnc-ursinrsm60317.2024.10465175",
+      "doiKey": "10.23919/usnc-ursinrsm60317.2024.10465175",
+      "title": "1-Bit, Wideband mmWave Phase Shifter for Reconfigurable Intelligent Surfaces with Minimum Phase Errors",
+      "date": "2024-01-09",
+      "year": 2024,
+      "citedBy": 9,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "United States National Committee of URSI National Radio Science Meeting",
+      "url": "https://doi.org/10.23919/usnc-ursinrsm60317.2024.10465175",
+      "authors": [
+        "Tatiana Valera",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "Arjuna Madanayake",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389101838",
+      "doi": "https://doi.org/10.1109/sensors56945.2023.10325299",
+      "doiKey": "10.1109/sensors56945.2023.10325299",
+      "title": "How Challenging is it to Design a Practical Superdirective Antenna Array?",
+      "date": "2023-10-29",
+      "year": 2023,
+      "citedBy": 8,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...",
+      "url": "https://doi.org/10.1109/sensors56945.2023.10325299",
+      "authors": [
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386431935",
+      "doi": "https://doi.org/10.1109/tcomm.2023.3311449",
+      "doiKey": "10.1109/tcomm.2023.3311449",
+      "title": "Superdirective Antenna Pairs for Energy-Efficient Terahertz Massive MIMO",
+      "date": "2023-09-04",
+      "year": 2023,
+      "citedBy": 34,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Communications",
+      "url": "https://doi.org/10.1109/tcomm.2023.3311449",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386524182",
+      "doi": "https://doi.org/10.1109/usnc-ursi52151.2023.10237621",
+      "doiKey": "10.1109/usnc-ursi52151.2023.10237621",
+      "title": "5G Multilayer Slot Array Antenna Fed by Integrated Substrate Groove Gap Waveguide for 26 GHz Band",
+      "date": "2023-07-23",
+      "year": 2023,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/usnc-ursi52151.2023.10237621",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386495013",
+      "doi": "https://doi.org/10.1109/usnc-ursi52151.2023.10238021",
+      "doiKey": "10.1109/usnc-ursi52151.2023.10238021",
+      "title": "Electromagnetic Scanning System for Pneumothorax Classification",
+      "date": "2023-07-23",
+      "year": 2023,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/usnc-ursi52151.2023.10238021",
+      "authors": [
+        "Paschalina Foti",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4383747407",
+      "doi": "https://doi.org/10.1109/iwat57058.2023.10171621",
+      "doiKey": "10.1109/iwat57058.2023.10171621",
+      "title": "Aperture-coupled Bowtie Patch Antenna Design for Autonomous Driving Applications",
+      "date": "2023-05-15",
+      "year": 2023,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat57058.2023.10171621",
+      "authors": [
+        "Lazaros Alexios Iliadis",
+        "Achilles D. Boursianis",
+        "Vasileios P. Rekkas",
+        "Zaharias D. Zaharis",
+        "Stavros Koulouridis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4378842100",
+      "doi": "https://doi.org/10.23919/eucap57121.2023.10133674",
+      "doiKey": "10.23919/eucap57121.2023.10133674",
+      "title": "Periodic EBG Mushroom Unit Cells for Leakage & Sidelobes Reduction in Hybrid Multilayered Antenna Based on Gap Waveguide Technology",
+      "date": "2023-03-26",
+      "year": 2023,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap57121.2023.10133674",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4378842029",
+      "doi": "https://doi.org/10.23919/eucap57121.2023.10133454",
+      "doiKey": "10.23919/eucap57121.2023.10133454",
+      "title": "Hybrid Glide Symmetries and Printed Periodic Surfaces for Leakage & Mutual Reduction on Slotted Antennas Fed by Groove Gap Waveguide",
+      "date": "2023-03-26",
+      "year": 2023,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap57121.2023.10133454",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4321020679",
+      "doi": "https://doi.org/10.23919/usnc-ursinrsm57470.2023.10043172",
+      "doiKey": "10.23919/usnc-ursinrsm57470.2023.10043172",
+      "title": "UHF/VHF Tightly Coupled Dipole Array for CubeSat-based Spaceborne Ice Sounding Radar",
+      "date": "2023-01-10",
+      "year": 2023,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "United States National Committee of URSI National Radio Science Meeting",
+      "url": "https://doi.org/10.23919/usnc-ursinrsm57470.2023.10043172",
+      "authors": [
+        "Muhammad Mubasshir Hossain",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384519103",
+      "doi": "https://doi.org/10.1109/ojap.2023.3295846",
+      "doiKey": "10.1109/ojap.2023.3295846",
+      "title": "Feed Integration and Packaging of a Millimeter-Wave Antenna Array",
+      "date": "2023-01-01",
+      "year": 2023,
+      "citedBy": 4,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of Antennas and Propagation",
+      "url": "https://doi.org/10.1109/ojap.2023.3295846",
+      "authors": [
+        "Matthew W. Nichols",
+        "Stavros Koulouridis",
+        "Satheesh Bojja Venkatakrishnan",
+        "Elias A. Alwan",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4313229758",
+      "doi": "https://doi.org/10.1109/lwc.2022.3232631",
+      "doiKey": "10.1109/lwc.2022.3232631",
+      "title": "A Novel Two-Parametric ISI-Free Pulse Based on Inverse Hyperbolic Functions",
+      "date": "2022-12-28",
+      "year": 2022,
+      "citedBy": 7,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Wireless Communications Letters",
+      "url": "https://doi.org/10.1109/lwc.2022.3232631",
+      "authors": [
+        "Dimitrios Tyrovolas",
+        "Songbing Liang",
+        "George K. Karagiannidis",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4315630220",
+      "doi": "https://doi.org/10.1109/globecom48099.2022.10001417",
+      "doiKey": "10.1109/globecom48099.2022.10001417",
+      "title": "Superdirective Arrays with Finite-Length Dipoles: Modeling and New Perspectives",
+      "date": "2022-12-04",
+      "year": 2022,
+      "citedBy": 15,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Globecom",
+      "url": "https://doi.org/10.1109/globecom48099.2022.10001417",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4309960984",
+      "doi": "https://doi.org/10.1002/9781119875284.ch2",
+      "doiKey": "10.1002/9781119875284.ch2",
+      "title": "IRS in the Near‐Field: From Basic Principles to Optimal Design",
+      "date": "2022-11-25",
+      "year": 2022,
+      "citedBy": 0,
+      "type": "book-chapter",
+      "typeLabel": "Book chapter",
+      "venue": "Wiley eBooks",
+      "url": "https://doi.org/10.1002/9781119875284.ch2",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4296913304",
+      "doi": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886187",
+      "doiKey": "10.1109/ap-s/usnc-ursi47032.2022.9886187",
+      "title": "Wideband Antenna Design for 5G mmWave Applications Using Enhanced Adaptive Differential Evolution",
+      "date": "2022-07-10",
+      "year": 2022,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886187",
+      "authors": [
+        "Sotirios K. Goudos",
+        "Achilles D. Boursianis",
+        "Ali Wagdy Mohamed",
+        "Marco Salucci",
+        "Stavros Koulouridis",
+        "Christos J. Christodoulou"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4296910118",
+      "doi": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886108",
+      "doiKey": "10.1109/ap-s/usnc-ursi47032.2022.9886108",
+      "title": "Dual-Band Frequency Selective Surface Design Using Artificial Hummingbird Algorithm",
+      "date": "2022-07-10",
+      "year": 2022,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886108",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Maria S. Papadopoulou",
+        "Stavros Koulouridis",
+        "Apostolos Georgiadis",
+        "Manos M. Tentzeris",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4296908560",
+      "doi": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886598",
+      "doiKey": "10.1109/ap-s/usnc-ursi47032.2022.9886598",
+      "title": "On Multilayer Slot Antenna Configurations, equipped with Ridged Gap Waveguide Feeding and Glide Symmetric Holes for 5G mmWave Platforms",
+      "date": "2022-07-10",
+      "year": 2022,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886598",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283818361",
+      "doi": "https://doi.org/10.1109/iwat54881.2022.9810904",
+      "doiKey": "10.1109/iwat54881.2022.9810904",
+      "title": "Wearable Patch Antenna using Complementary Split Ring Resonator for Pneumothorax Detection",
+      "date": "2022-05-16",
+      "year": 2022,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat54881.2022.9810904",
+      "authors": [
+        "Paschalina Foti",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283816846",
+      "doi": "https://doi.org/10.1109/iwat54881.2022.9811061",
+      "doiKey": "10.1109/iwat54881.2022.9811061",
+      "title": "Efficient Circular Polarized Metamaterial RF Energy Harvester for Wi-Fi Applications",
+      "date": "2022-05-16",
+      "year": 2022,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat54881.2022.9811061",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco",
+        "Manos M. Tentzeris"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283812812",
+      "doi": "https://doi.org/10.1109/iwat54881.2022.9810997",
+      "doiKey": "10.1109/iwat54881.2022.9810997",
+      "title": "Frequency Selective Surface Design Using Coot Optimization Algorithm for 5G Applications",
+      "date": "2022-05-16",
+      "year": 2022,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat54881.2022.9810997",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Maria S. Papadopoulou",
+        "Marco Salucci",
+        "Alessandro Polo",
+        "Panagiotis G. Sarigiannidis",
+        "Stavros Koulouridis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4221086405",
+      "doi": "https://doi.org/10.1017/s1759078722000253",
+      "doiKey": "10.1017/s1759078722000253",
+      "title": "SAR and thermal distribution of pregnant woman and child inside elevator cabin",
+      "date": "2022-03-29",
+      "year": 2022,
+      "citedBy": 3,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "International Journal of Microwave and Wireless Technologies",
+      "url": "https://doi.org/10.1017/s1759078722000253",
+      "authors": [
+        "Ioanna Karatsi",
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4221066523",
+      "doi": "https://doi.org/10.1038/s41598-022-08665-4",
+      "doiKey": "10.1038/s41598-022-08665-4",
+      "title": "Frequency independent, remotely reconfigurable passive coherent perfect absorber using conventional inkjet-printing technology",
+      "date": "2022-03-28",
+      "year": 2022,
+      "citedBy": 4,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-022-08665-4",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Gabriel Gonçalves Machado",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4281563515",
+      "doi": "https://doi.org/10.23919/eucap53622.2022.9769513",
+      "doiKey": "10.23919/eucap53622.2022.9769513",
+      "title": "A $4\\times 4$ Double Slot Antenna Array Unit Based on Gap Waveguide Technology for mm-Wave Frequencies",
+      "date": "2022-03-27",
+      "year": 2022,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap53622.2022.9769513",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4286444900",
+      "doi": "https://doi.org/10.2528/pierm22031103",
+      "doiKey": "10.2528/pierm22031103",
+      "title": "CHARACTERIZATION OF AN INTRA-BODY WIRELESS LINK IN THE UHF BAND",
+      "date": "2022-01-01",
+      "year": 2022,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Progress In Electromagnetics Research M",
+      "url": "https://doi.org/10.2528/pierm22031103",
+      "authors": [
+        "Fatiha Mghar",
+        "Antoine M. Diet",
+        "Chadi Gannouni",
+        "Lionel Pichon",
+        "Olivier Meyer",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206290963",
+      "doi": "https://doi.org/10.3390/telecom3010001",
+      "doiKey": "10.3390/telecom3010001",
+      "title": "A Novel Dual-Band Implantable Antenna for Pancreas Telemetry Sensor Applications",
+      "date": "2022-01-01",
+      "year": 2022,
+      "citedBy": 16,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Telecom",
+      "url": "https://doi.org/10.3390/telecom3010001",
+      "authors": [
+        "Maria Matthaiou",
+        "Stavros Koulouridis",
+        "Stavros A. Kotsopoulos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4200145059",
+      "doi": "https://doi.org/10.3390/s21248452",
+      "doiKey": "10.3390/s21248452",
+      "title": "Implementation of Resonant Electric Based Metamaterials for Electromagnetic Wave Manipulation at Microwave Frequencies",
+      "date": "2021-12-18",
+      "year": 2021,
+      "citedBy": 4,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Sensors",
+      "url": "https://doi.org/10.3390/s21248452",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Sandhya Chandravanshi",
+        "Okan Yurduseven",
+        "Dmitry E. Zelenchuk",
+        "Oleksandr Malyuskin",
+        "Muhammad Ali Babar Abbasi",
+        "Vincent Fusco",
+        "Simon L. Cotton"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4213183026",
+      "doi": "https://doi.org/10.1109/aps/ursi47566.2021.9704117",
+      "doiKey": "10.1109/aps/ursi47566.2021.9704117",
+      "title": "A Low Profile Dual Band (28/38GHz) and Dual Polarized Antenna for 5G MIMO Applications",
+      "date": "2021-12-04",
+      "year": 2021,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps/ursi47566.2021.9704117",
+      "authors": [
+        "Panagiotis Petroutsos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4213079996",
+      "doi": "https://doi.org/10.1109/aps/ursi47566.2021.9704184",
+      "doiKey": "10.1109/aps/ursi47566.2021.9704184",
+      "title": "Implantable Antenna Design Using Improved Grey Wolf Optimizer Algorithm",
+      "date": "2021-12-04",
+      "year": 2021,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps/ursi47566.2021.9704184",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Sotirios K. Goudos",
+        "Maria Matthaiou",
+        "Stavros Koulouridis",
+        "Marco Salucci"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3193513252",
+      "doi": "https://doi.org/10.1109/ieeeconf53345.2021.9723188",
+      "doiKey": "10.1109/ieeeconf53345.2021.9723188",
+      "title": "Electromagnetic Modeling of Holographic Intelligent Reflecting Surfaces at Terahertz Bands",
+      "date": "2021-10-31",
+      "year": 2021,
+      "citedBy": 18,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Asilomar Conference on Signals, Systems and Computers (ACSSC)",
+      "url": "https://doi.org/10.1109/ieeeconf53345.2021.9723188",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Boris Bellalta",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3209303021",
+      "doi": "https://doi.org/10.48550/arxiv.2110.15768",
+      "doiKey": "10.48550/arxiv.2110.15768",
+      "title": "Intelligent Reflecting Surface-Aided Wideband THz Communications: Modeling and Analysis",
+      "date": "2021-10-29",
+      "year": 2021,
+      "citedBy": 4,
+      "type": "preprint",
+      "typeLabel": "Preprint",
+      "venue": "Repositori digital de la UPF (Universitat Pompeu Fabra)",
+      "url": "https://doi.org/10.48550/arxiv.2110.15768",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Boris Bellalta",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3200839656",
+      "doi": "https://doi.org/10.3390/app11188330",
+      "doiKey": "10.3390/app11188330",
+      "title": "Emerging Swarm Intelligence Algorithms and Their Applications in Antenna Design: The GWO, WOA, and SSA Optimizers",
+      "date": "2021-09-08",
+      "year": 2021,
+      "citedBy": 48,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app11188330",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Maria S. Papadopoulou",
+        "Marco Salucci",
+        "Alessandro Polo",
+        "Panagiotis G. Sarigiannidis",
+        "Kostas E. Psannis",
+        "Seyedali Mirjalili",
+        "Stavros Koulouridis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3186251366",
+      "doi": "https://doi.org/10.1109/mocast52088.2021.9493382",
+      "doiKey": "10.1109/mocast52088.2021.9493382",
+      "title": "Dual-Band Frequency Selective Surface Design Using Harris Hawks Optimization",
+      "date": "2021-07-05",
+      "year": 2021,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Modern Circuits and Systems Technologies",
+      "url": "https://doi.org/10.1109/mocast52088.2021.9493382",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Marco Salucci",
+        "Stavros Koulouridis",
+        "Apostolos Georgiadis",
+        "Manos M. Tentzeris",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3183633926",
+      "doi": "https://doi.org/10.1109/mocast52088.2021.9493403",
+      "doiKey": "10.1109/mocast52088.2021.9493403",
+      "title": "Design and Analysis of an Implantable Dual-Band Antenna for Pancreas Biotelemetry",
+      "date": "2021-07-05",
+      "year": 2021,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Modern Circuits and Systems Technologies",
+      "url": "https://doi.org/10.1109/mocast52088.2021.9493403",
+      "authors": [
+        "Maria Matthaiou",
+        "Stavros Koulouridis",
+        "Stavros A. Kotsopoulos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3145217736",
+      "doi": "https://doi.org/10.1109/iccworkshops50388.2021.9473890",
+      "doiKey": "10.1109/iccworkshops50388.2021.9473890",
+      "title": "Intelligent Reflecting Surfaces at Terahertz Bands: Channel Modeling and Analysis",
+      "date": "2021-06-01",
+      "year": 2021,
+      "citedBy": 89,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE International Conference on Communications workshops",
+      "url": "https://doi.org/10.1109/iccworkshops50388.2021.9473890",
+      "authors": [
+        "Konstantinos Dovelos",
+        "Stylianos D. Asimonis",
+        "Hien Quoc Ngo",
+        "Boris Bellalta",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3163408591",
+      "doi": "https://doi.org/10.3390/s21103460",
+      "doiKey": "10.3390/s21103460",
+      "title": "Triple-Band Single-Layer Rectenna for Outdoor RF Energy Harvesting Applications",
+      "date": "2021-05-16",
+      "year": 2021,
+      "citedBy": 43,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Sensors",
+      "url": "https://doi.org/10.3390/s21103460",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Maria S. Papadopoulou",
+        "Stavros Koulouridis",
+        "Paolo Rocca",
+        "Apostolos Georgiadis",
+        "Manos M. Tentzeris",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3157009785",
+      "doi": "https://doi.org/10.1016/j.compositesb.2021.108896",
+      "doiKey": "10.1016/j.compositesb.2021.108896",
+      "title": "Carbon nanotubes films in glass fiber polymer matrix forming structures with high absorption and shielding performance in X-Band",
+      "date": "2021-04-20",
+      "year": 2021,
+      "citedBy": 36,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Composites Part B: Engineering",
+      "url": "https://doi.org/10.1016/j.compositesb.2021.108896",
+      "authors": [
+        "Apostolos I. Sotiropoulos",
+        "Stavros Koulouridis",
+        "Athanasios Masouras",
+        "Vasilis Kostopoulos",
+        "Hristos T. Anastassiu"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3151174624",
+      "doi": "https://doi.org/10.3390/jlpea11020016",
+      "doiKey": "10.3390/jlpea11020016",
+      "title": "Internet of Things: A Review on Theory Based Impedance Matching Techniques for Energy Efficient RF Systems",
+      "date": "2021-03-31",
+      "year": 2021,
+      "citedBy": 15,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Journal of Low Power Electronics and Applications",
+      "url": "https://doi.org/10.3390/jlpea11020016",
+      "authors": [
+        "Benoit Couraud",
+        "Remy Vauche",
+        "Spyridon Nektarios Daskalakis",
+        "David Flynn",
+        "Thibaut Deleruyelle",
+        "Edith Kussener",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3119589213",
+      "doi": "https://doi.org/10.23919/eucap51087.2021.9411224",
+      "doiKey": "10.23919/eucap51087.2021.9411224",
+      "title": "Millimeter-wave Multimode Circular Array for Spatially Encoded Beamforming in a Wide Coverage Area",
+      "date": "2021-03-22",
+      "year": 2021,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap51087.2021.9411224",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Muhammad Ali Babar Abbasi",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3096977212",
+      "doi": "https://doi.org/10.1038/s41598-021-83301-1",
+      "doiKey": "10.1038/s41598-021-83301-1",
+      "title": "Millimeter-wave multi-mode circular antenna array for uni-cast multi-cast and OAM communication",
+      "date": "2021-03-02",
+      "year": 2021,
+      "citedBy": 22,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-021-83301-1",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Muhammad Ali Babar Abbasi",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3176507343",
+      "doi": "https://doi.org/10.1109/access.2021.3106544",
+      "doiKey": "10.1109/access.2021.3106544",
+      "title": "Coalition Formation Games for Improved Cell-Edge User Service in Downlink NOMA and MU-MIMO Small Cell Systems",
+      "date": "2021-01-01",
+      "year": 2021,
+      "citedBy": 5,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/access.2021.3106544",
+      "authors": [
+        "Panagiotis Georgakopoulos",
+        "Tafseer Akhtar",
+        "Christos Mavrokefalidis",
+        "Ilias Politis",
+        "Kostas Berberidis",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3117082656",
+      "doi": "https://doi.org/10.1109/ojap.2020.3048495",
+      "doiKey": "10.1109/ojap.2020.3048495",
+      "title": "Multiband Patch Antenna Design Using Nature-Inspired Optimization Method",
+      "date": "2020-12-31",
+      "year": 2020,
+      "citedBy": 78,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of Antennas and Propagation",
+      "url": "https://doi.org/10.1109/ojap.2020.3048495",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Maria S. Papadopoulou",
+        "Juliano Pierezan",
+        "Viviana Cocco Mariani",
+        "Leandro dos Santos Coelho",
+        "Panagiotis G. Sarigiannidis",
+        "Stavros Koulouridis",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4287631641",
+      "doi": "https://doi.org/10.48550/arxiv.2010.14035",
+      "doiKey": "10.48550/arxiv.2010.14035",
+      "title": "Two-Parametric Nyquist Pulses with Better Performance Based on Inverse Hyperbolic Functions",
+      "date": "2020-10-27",
+      "year": 2020,
+      "citedBy": 0,
+      "type": "preprint",
+      "typeLabel": "Preprint",
+      "venue": "arXiv",
+      "url": "https://doi.org/10.48550/arxiv.2010.14035",
+      "authors": [
+        "Songbing Liang",
+        "Stylianos D. Asimonis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3011188394",
+      "doi": "https://doi.org/10.1017/s1759078720000197",
+      "doiKey": "10.1017/s1759078720000197",
+      "title": "Design and characterization of a dual-band miniaturized circular antenna for deep in body biomedical wireless applications",
+      "date": "2020-03-19",
+      "year": 2020,
+      "citedBy": 16,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "International Journal of Microwave and Wireless Technologies",
+      "url": "https://doi.org/10.1017/s1759078720000197",
+      "authors": [
+        "Shuoliang Ding",
+        "Stavros Koulouridis",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3042202850",
+      "doi": "https://doi.org/10.23919/eucap48036.2020.9135735",
+      "doiKey": "10.23919/eucap48036.2020.9135735",
+      "title": "Wearable 5-Gigahertz Wi-Fi Antenna Design Using Whale Optimization Algorithm",
+      "date": "2020-03-01",
+      "year": 2020,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap48036.2020.9135735",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Stavros Koulouridis",
+        "Dimitrios Georgoulas",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3041400653",
+      "doi": "https://doi.org/10.23919/eucap48036.2020.9135948",
+      "doiKey": "10.23919/eucap48036.2020.9135948",
+      "title": "Propagation Analysis for an Implanted Antenna Model at Pancreas",
+      "date": "2020-03-01",
+      "year": 2020,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap48036.2020.9135948",
+      "authors": [
+        "Konstantina Zarafeta",
+        "Stavros Koulouridis",
+        "Stavros A. Kotsopoulos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3041192064",
+      "doi": "https://doi.org/10.23919/eucap48036.2020.9135804",
+      "doiKey": "10.23919/eucap48036.2020.9135804",
+      "title": "Impact of Parameters Variability on the Performances of an Implanted Antenna for Biomedical Applications",
+      "date": "2020-03-01",
+      "year": 2020,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap48036.2020.9135804",
+      "authors": [
+        "Shuoliang Ding",
+        "Yao Pei",
+        "Lionel Pichon",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3021016393",
+      "doi": "https://doi.org/10.1109/iwat48004.2020.1570609565",
+      "doiKey": "10.1109/iwat48004.2020.1570609565",
+      "title": "Modified Patch Antenna Design Using Moth Search Algorithm for RF Energy Harvesting Applications",
+      "date": "2020-02-01",
+      "year": 2020,
+      "citedBy": 5,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat48004.2020.1570609565",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Stavros Koulouridis",
+        "Paolo Rocca",
+        "Sotirios K. Goudos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3093639060",
+      "doi": "https://doi.org/10.1109/access.2020.3032848",
+      "doiKey": "10.1109/access.2020.3032848",
+      "title": "Implantable Wireless Transmission Rectenna System for Biomedical Wireless Applications",
+      "date": "2020-01-01",
+      "year": 2020,
+      "citedBy": 52,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/access.2020.3032848",
+      "authors": [
+        "Shuoliang Ding",
+        "Stavros Koulouridis",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3036445703",
+      "doi": "https://doi.org/10.1109/ojcoms.2020.3017237",
+      "doiKey": "10.1109/ojcoms.2020.3017237",
+      "title": "Intelligent Reflecting Surfaces With Spatial Modulation: An Electromagnetic Perspective",
+      "date": "2020-01-01",
+      "year": 2020,
+      "citedBy": 68,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Open Journal of the Communications Society",
+      "url": "https://doi.org/10.1109/ojcoms.2020.3017237",
+      "authors": [
+        "Okan Yurduseven",
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3005175405",
+      "doi": "https://doi.org/10.1017/wpt.2019.16",
+      "doiKey": "10.1017/wpt.2019.16",
+      "title": "Miniaturized implantable power transmission system for biomedical wireless applications",
+      "date": "2020-01-01",
+      "year": 2020,
+      "citedBy": 14,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Wireless Power Transfer",
+      "url": "https://doi.org/10.1017/wpt.2019.16",
+      "authors": [
+        "Shuoliang Ding",
+        "Stavros Koulouridis",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2970906501",
+      "doi": "https://doi.org/10.1038/s41598-019-48761-6",
+      "doiKey": "10.1038/s41598-019-48761-6",
+      "title": "Polarization Insensitive, Wide-Angle, Ultra-wideband, Flexible, Resistively Loaded, Electromagnetic Metamaterial Absorber using Conventional Inkjet-Printing Technology",
+      "date": "2019-08-26",
+      "year": 2019,
+      "citedBy": 75,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-019-48761-6",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2959333466",
+      "doi": "https://doi.org/10.1109/tap.2019.2927879",
+      "doiKey": "10.1109/tap.2019.2927879",
+      "title": "A Dual-Band Implantable Rectenna for Wireless Data and Power Support at Sub-GHz Region",
+      "date": "2019-07-16",
+      "year": 2019,
+      "citedBy": 108,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/tap.2019.2927879",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2982509438",
+      "doi": "https://doi.org/10.1109/apusncursinrsm.2019.8888685",
+      "doiKey": "10.1109/apusncursinrsm.2019.8888685",
+      "title": "High Efficiency RF Energy Harvester for IoT Embedded Sensor Nodes",
+      "date": "2019-07-01",
+      "year": 2019,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/apusncursinrsm.2019.8888685",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Spyridon Nektarios Daskalakis",
+        "Vincent Fusco",
+        "Manos M. Tentzeris",
+        "Apostolos Georgiadis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2982421764",
+      "doi": "https://doi.org/10.1109/apusncursinrsm.2019.8889330",
+      "doiKey": "10.1109/apusncursinrsm.2019.8889330",
+      "title": "The Future of Backscatter in Precision Agriculture",
+      "date": "2019-07-01",
+      "year": 2019,
+      "citedBy": 14,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/apusncursinrsm.2019.8889330",
+      "authors": [
+        "Spyridon Nektarios Daskalakis",
+        "Stylianos D. Asimonis",
+        "George Goussetis",
+        "Manos M. Tentzeris",
+        "Apostolos Georgiadis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3015402765",
+      "doi": "https://doi.org/10.1109/wptc45513.2019.9055687",
+      "doiKey": "10.1109/wptc45513.2019.9055687",
+      "title": "Implantable rectenna system for biomedical wireless applications",
+      "date": "2019-06-01",
+      "year": 2019,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE Wireless Power Transfer Conference",
+      "url": "https://doi.org/10.1109/wptc45513.2019.9055687",
+      "authors": [
+        "Shuoliang Ding",
+        "Stavros Koulouridis",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2972756163",
+      "doi": null,
+      "doiKey": "",
+      "title": "A Dual-Band Miniaturized Circular Antenna for Deep in Body Biomedical Wireless Applications",
+      "date": "2019-04-01",
+      "year": 2019,
+      "citedBy": 11,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "HAL",
+      "url": "https://openalex.org/W2972756163",
+      "authors": [
+        "Shuoliang Ding",
+        "Stavros Koulouridis",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2953357791",
+      "doi": "https://doi.org/10.1109/iwat.2019.8730626",
+      "doiKey": "10.1109/iwat.2019.8730626",
+      "title": "Patch Antenna Design for C2C Communication Systems Using Monarch Butterfly Optimization",
+      "date": "2019-03-01",
+      "year": 2019,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat.2019.8730626",
+      "authors": [
+        "Achilles D. Boursianis",
+        "Sotirios K. Goudos",
+        "Nikolaos V. Kantartzis",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2895477910",
+      "doi": "https://doi.org/10.1038/s41598-018-33388-w",
+      "doiKey": "10.1038/s41598-018-33388-w",
+      "title": "Efficient and Sensitive Electrically Small Rectenna for Ultra-Low Power RF Energy Harvesting",
+      "date": "2018-10-09",
+      "year": 2018,
+      "citedBy": 73,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-018-33388-w",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco",
+        "Apostolos Georgiadis",
+        "Theodoros Samaras"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2897787799",
+      "doi": "https://doi.org/10.1109/imws-5g.2018.8484384",
+      "doiKey": "10.1109/imws-5g.2018.8484384",
+      "title": "RF Energy Harvesting with Dense Rectenna-Arrays Using Electrically Small Rectennas Suitable for IoT 5G Embedded Sensor Nodes",
+      "date": "2018-08-01",
+      "year": 2018,
+      "citedBy": 14,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE MTT-S International Microwave Workshop Series on 5G Hardware and System Technologies (IMWS-5G)",
+      "url": "https://doi.org/10.1109/imws-5g.2018.8484384",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2889960731",
+      "doi": "https://doi.org/10.1109/jsen.2018.2861431",
+      "doiKey": "10.1109/jsen.2018.2861431",
+      "title": "A uW Backscatter-Morse-Leaf Sensor for Low-Power Agricultural Wireless Sensor Networks",
+      "date": "2018-07-31",
+      "year": 2018,
+      "citedBy": 170,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Sensors Journal",
+      "url": "https://doi.org/10.1109/jsen.2018.2861431",
+      "authors": [
+        "Spyridon Nektarios Daskalakis",
+        "George Goussetis",
+        "Stylianos D. Asimonis",
+        "Manos M. Tentzeris",
+        "Apostolos Georgiadis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2898801165",
+      "doi": "https://doi.org/10.1109/eeeic.2018.8494536",
+      "doiKey": "10.1109/eeeic.2018.8494536",
+      "title": "Environmental Impact Analysis of Electric Power Lines",
+      "date": "2018-06-01",
+      "year": 2018,
+      "citedBy": 12,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE International Conference on Environment and Electrical Engineering and IEEE Industrial and Commercial Power Systems Europe (EEEIC / I&CPS Europe)",
+      "url": "https://doi.org/10.1109/eeeic.2018.8494536",
+      "authors": [
+        "J. Gonos",
+        "Antonios G. Kladas",
+        "Dimitris P. Labridis",
+        "Pantelis N. Mikropoulos",
+        "Stavros Koulouridis",
+        "Eleftheria C. Pyrgioti",
+        "George A. Kyriacou",
+        "Anastasia S. Safigianni"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2766465371",
+      "doi": "https://doi.org/10.1049/iet-map.2017.0548",
+      "doiKey": "10.1049/iet-map.2017.0548",
+      "title": "Analysis of the microstrip‐grid array antenna and proposal of a new high‐gain, low‐complexity and planar long‐range WiFi antenna",
+      "date": "2018-01-12",
+      "year": 2018,
+      "citedBy": 24,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IET Microwaves, Antennas & Propagation",
+      "url": "https://doi.org/10.1049/iet-map.2017.0548",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Theodoros Samaras",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2966414653",
+      "doi": "https://doi.org/10.2528/pierm18032705",
+      "doiKey": "10.2528/pierm18032705",
+      "title": "MINIATURIZATION OF A PIFA ANTENNA FOR BIOMEDICAL APPLICATIONS USING ARTIFICIAL NEURAL NETWORKS",
+      "date": "2018-01-01",
+      "year": 2018,
+      "citedBy": 7,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Progress In Electromagnetics Research M",
+      "url": "https://doi.org/10.2528/pierm18032705",
+      "authors": [
+        "Asma Djellid",
+        "Lionel Pichon",
+        "Stavros Koulouridis",
+        "Farid Bouttout"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2786756844",
+      "doi": null,
+      "doiKey": "",
+      "title": "(Invited) Planar Perodic Geometries: How to Reflect or Absorb Electromagnetic Energy in a Specific Manner",
+      "date": "2017-12-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Research Portal (Queen's University Belfast)",
+      "url": "https://openalex.org/W2786756844",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2760895097",
+      "doi": "https://doi.org/10.1109/map.2017.2736947",
+      "doiKey": "10.1109/map.2017.2736947",
+      "title": "2017 IEEE International Workshop on Antenna Technology in Athens [Meeting Reports]",
+      "date": "2017-10-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Propagation Magazine",
+      "url": "https://doi.org/10.1109/map.2017.2736947",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2765525909",
+      "doi": "https://doi.org/10.1109/apusncursinrsm.2017.8072886",
+      "doiKey": "10.1109/apusncursinrsm.2017.8072886",
+      "title": "Integration of inductive energy harvesting in a biotelemetry implant",
+      "date": "2017-07-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/apusncursinrsm.2017.8072886",
+      "authors": [
+        "Stavros Koulouridis",
+        "Antoine M. Diet",
+        "Yann Le Bihan",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2608523105",
+      "doi": "https://doi.org/10.1109/vtcspring.2017.8108586",
+      "doiKey": "10.1109/vtcspring.2017.8108586",
+      "title": "Analysis of Different Planar Antenna Arrays for mmWave Massive MIMO Systems",
+      "date": "2017-06-01",
+      "year": 2017,
+      "citedBy": 72,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE Vehicular Technology Conference",
+      "url": "https://doi.org/10.1109/vtcspring.2017.8108586",
+      "authors": [
+        "Weiqiang Tan",
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou",
+        "Yu Han",
+        "Li Xiao",
+        "Shi Jin"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2613932318",
+      "doi": "https://doi.org/10.1109/tap.2017.2702718",
+      "doiKey": "10.1109/tap.2017.2702718",
+      "title": "On the Design of Miniature MedRadio Implantable Antennas",
+      "date": "2017-05-12",
+      "year": 2017,
+      "citedBy": 47,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/tap.2017.2702718",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2940080464",
+      "doi": null,
+      "doiKey": "",
+      "title": "Inductive and Radiating Energy Harvesting for an Implanted Biotelemetry Antenna",
+      "date": "2017-03-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "HAL",
+      "url": "https://openalex.org/W2940080464",
+      "authors": [
+        "Quang-Trung Luu",
+        "Stavros Koulouridis",
+        "Antoine M. Diet",
+        "Yann Le Bihan",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2785524012",
+      "doi": null,
+      "doiKey": "",
+      "title": "(Invited) RF Energy Harvesting via Metamaterial Inspired Structures, Rank prize lecture",
+      "date": "2017-03-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Research Portal (Queen's University Belfast)",
+      "url": "https://openalex.org/W2785524012",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Vincent Fusco"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2621380710",
+      "doi": "https://doi.org/10.23919/eucap.2017.7928571",
+      "doiKey": "10.23919/eucap.2017.7928571",
+      "title": "Performance evaluation and sensitivity analysis of a novel rectenna system for deep implanted devices",
+      "date": "2017-03-01",
+      "year": 2017,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap.2017.7928571",
+      "authors": [
+        "Sofia Bakogianni",
+        "Mihalis Palaiologos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2621133028",
+      "doi": "https://doi.org/10.23919/eucap.2017.7928620",
+      "doiKey": "10.23919/eucap.2017.7928620",
+      "title": "Investigation of inductive and radiating energy harvesting for an implanted biotelemetry antenna",
+      "date": "2017-03-01",
+      "year": 2017,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.23919/eucap.2017.7928620",
+      "authors": [
+        "Quang-Trung Luu",
+        "Stavros Koulouridis",
+        "Antoine M. Diet",
+        "Yann Le Bihan",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2611183125",
+      "doi": "https://doi.org/10.1109/iwat.2017.7915348",
+      "doiKey": "10.1109/iwat.2017.7915348",
+      "title": "Sub-GHz inductive power transmission from helical coils for implanted medical devices",
+      "date": "2017-01-01",
+      "year": 2017,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Workshop on Antenna Technology",
+      "url": "https://doi.org/10.1109/iwat.2017.7915348",
+      "authors": [
+        "Antoine M. Diet",
+        "Stavros Koulouridis",
+        "Yann Le Bihan",
+        "Quang-Trung Luu",
+        "Olivier Meyer",
+        "Lionel Pichon",
+        "Marc Biancheri-Astier"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2531791143",
+      "doi": "https://doi.org/10.1109/map.2016.2593975",
+      "doiKey": "10.1109/map.2016.2593975",
+      "title": "2017 International Workshop on Antenna Technology: Small Antennas, Innovative Structures, and Applications. Special interests: Applications of Antennas in Medical Technologies",
+      "date": "2016-10-01",
+      "year": 2016,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Propagation Magazine",
+      "url": "https://doi.org/10.1109/map.2016.2593975",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2440845537",
+      "doi": "https://doi.org/10.1109/tmtt.2016.2572677",
+      "doiKey": "10.1109/tmtt.2016.2572677",
+      "title": "Soil Moisture Scatter Radio Networking With Low Power",
+      "date": "2016-06-13",
+      "year": 2016,
+      "citedBy": 63,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "url": "https://doi.org/10.1109/tmtt.2016.2572677",
+      "authors": [
+        "Spyridon Nektarios Daskalakis",
+        "Stylianos D. Asimonis",
+        "Eleftherios Kampianakis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2546946968",
+      "doi": "https://doi.org/10.1109/aps.2016.7696523",
+      "doiKey": "10.1109/aps.2016.7696523",
+      "title": "Temperature variations for adults and child human models inside elevator cabin",
+      "date": "2016-06-01",
+      "year": 2016,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2016.7696523",
+      "authors": [
+        "Ioanna Karatsi",
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2546573023",
+      "doi": "https://doi.org/10.1109/aps.2016.7696230",
+      "doiKey": "10.1109/aps.2016.7696230",
+      "title": "Investigation of efficient wireless charging for deep implanted medical devices",
+      "date": "2016-06-01",
+      "year": 2016,
+      "citedBy": 8,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2016.7696230",
+      "authors": [
+        "Stavros Koulouridis",
+        "Sofia Bakogianni",
+        "Antoine M. Diet",
+        "Yann Le Bihan",
+        "Lionel Pichon"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2410397380",
+      "doi": "https://doi.org/10.1109/eucap.2016.7481970",
+      "doiKey": "10.1109/eucap.2016.7481970",
+      "title": "Design of a novel miniature implantable rectenna for in-body medical devices power support",
+      "date": "2016-04-01",
+      "year": 2016,
+      "citedBy": 27,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/eucap.2016.7481970",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2312571054",
+      "doi": "https://doi.org/10.1109/tmtt.2016.2533619",
+      "doiKey": "10.1109/tmtt.2016.2533619",
+      "title": "Sensitive and Efficient RF Harvesting Supply for Batteryless Backscatter Sensor Networks",
+      "date": "2016-03-17",
+      "year": 2016,
+      "citedBy": 189,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "url": "https://doi.org/10.1109/tmtt.2016.2533619",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Spyridon Nektarios Daskalakis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2287511094",
+      "doi": "https://doi.org/10.1109/eleco.2015.7394604",
+      "doiKey": "10.1109/eleco.2015.7394604",
+      "title": "Cooperation scheme between KNX and a microgrid control system for enhanced demand-side management",
+      "date": "2015-11-01",
+      "year": 2015,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "National Conference on Electrical and Electronics Engineering (ELECO)",
+      "url": "https://doi.org/10.1109/eleco.2015.7394604",
+      "authors": [
+        "Dimitrios Stimoniaris",
+        "Theofano M. Kollatou",
+        "Dimitrios Tsiamitros",
+        "Konstantinos Gavros",
+        "V. Kikis",
+        "Stylianos D. Asimonis",
+        "Mustafa Alparslan Zehir",
+        "Alp Batman",
+        "Mustafa Bağrıyanık",
+        "Aydoğan Özdemir",
+        "Evangelos N. Dialynas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2286217500",
+      "doi": "https://doi.org/10.1109/eleco.2015.7394527",
+      "doiKey": "10.1109/eleco.2015.7394527",
+      "title": "High efficiency and triple-band metamaterial electromagnetic energy hervester",
+      "date": "2015-11-01",
+      "year": 2015,
+      "citedBy": 20,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "National Conference on Electrical and Electronics Engineering (ELECO)",
+      "url": "https://doi.org/10.1109/eleco.2015.7394527",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Theofano M. Kollatou",
+        "Dimitrios Tsiamitros",
+        "Dimitrios Stimoniaris",
+        "Theodoros Samaras",
+        "John N. Sahalos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1954309523",
+      "doi": "https://doi.org/10.1109/aps.2015.7304772",
+      "doiKey": "10.1109/aps.2015.7304772",
+      "title": "Fundamental design analysis of small implantable dipole antennas",
+      "date": "2015-07-01",
+      "year": 2015,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2015.7304772",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1950157446",
+      "doi": "https://doi.org/10.1109/aps.2015.7304858",
+      "doiKey": "10.1109/aps.2015.7304858",
+      "title": "Sub-1 GHz far-field powering of implantable medical devices: Design and safety considerations",
+      "date": "2015-07-01",
+      "year": 2015,
+      "citedBy": 14,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2015.7304858",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2277452421",
+      "doi": "https://doi.org/10.1109/lawp.2015.2439039",
+      "doiKey": "10.1109/lawp.2015.2439039",
+      "title": "An Implantable Planar Dipole Antenna for Wireless MedRadio-Band Biotelemetry Devices",
+      "date": "2015-06-03",
+      "year": 2015,
+      "citedBy": 69,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2015.2439039",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1579422581",
+      "doi": null,
+      "doiKey": "",
+      "title": "Dosimetry study of anatomical pregnant woman & fetus models inside three different elevator cabins",
+      "date": "2015-05-13",
+      "year": 2015,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://openalex.org/W1579422581",
+      "authors": [
+        "Ioanna Karatsi",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1541321692",
+      "doi": null,
+      "doiKey": "",
+      "title": "On the geometry, impedance matching and quality factor of implantable planar dipole antennas",
+      "date": "2015-05-13",
+      "year": 2015,
+      "citedBy": 5,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://openalex.org/W1541321692",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1496864311",
+      "doi": null,
+      "doiKey": "",
+      "title": "Performance of a novel miniature antenna implanted into the human trunk for medical telemetry applications",
+      "date": "2015-05-13",
+      "year": 2015,
+      "citedBy": 8,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://openalex.org/W1496864311",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1568877971",
+      "doi": null,
+      "doiKey": "",
+      "title": "A new high-gain and low-complexity pattern-reconfigurable antenna",
+      "date": "2015-04-13",
+      "year": 2015,
+      "citedBy": 5,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Research Portal (Queen's University Belfast)",
+      "url": "https://openalex.org/W1568877971",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Argiris Theopoulos",
+        "Theodoros Samaras"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W969142291",
+      "doi": "https://doi.org/10.2528/pierm15022104",
+      "doiKey": "10.2528/pierm15022104",
+      "title": "INTER-SUBJECT VARIABILITY EVALUATION TOWARDS A ROBUST MICROWAVE SENSOR FOR PNEUMOTHORAX DIAGNOSIS",
+      "date": "2015-01-01",
+      "year": 2015,
+      "citedBy": 8,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Progress In Electromagnetics Research M",
+      "url": "https://doi.org/10.2528/pierm15022104",
+      "authors": [
+        "Maria I. Christopoulou",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2327712225",
+      "doi": "https://doi.org/10.1109/icsens.2014.6984948",
+      "doiKey": "10.1109/icsens.2014.6984948",
+      "title": "Soil moisture wireless sensing with analog scatter radio, low power, ultra-low cost and extended communication ranges",
+      "date": "2014-11-01",
+      "year": 2014,
+      "citedBy": 34,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...",
+      "url": "https://doi.org/10.1109/icsens.2014.6984948",
+      "authors": [
+        "Spyridon Nektarios Daskalakis",
+        "Stylianos D. Asimonis",
+        "Eleftherios Kampianakis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2317518213",
+      "doi": "https://doi.org/10.1109/iclp.2014.6973168",
+      "doiKey": "10.1109/iclp.2014.6973168",
+      "title": "Induced Voltage on a above-ground natural gas/oil pipeline due to lightning strike on a Transmission line",
+      "date": "2014-10-01",
+      "year": 2014,
+      "citedBy": 15,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Lightning Protection (ICLP)",
+      "url": "https://doi.org/10.1109/iclp.2014.6973168",
+      "authors": [
+        "Georgios D. Peppas",
+        "Marios-Panagiotis Papagiannis",
+        "Stavros Koulouridis",
+        "Eleftheria C. Pyrgioti"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2137548358",
+      "doi": "https://doi.org/10.1109/rfid-ta.2014.6934190",
+      "doiKey": "10.1109/rfid-ta.2014.6934190",
+      "title": "Efficient RF harvesting for low-power input with low-cost lossy substrate rectenna grid",
+      "date": "2014-09-01",
+      "year": 2014,
+      "citedBy": 37,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE International Conference on RFID Technology and Applications (RFID-TA)",
+      "url": "https://doi.org/10.1109/rfid-ta.2014.6934190",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Spyridon Nektarios Daskalakis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2011025948",
+      "doi": "https://doi.org/10.4028/www.scientific.net/msf.792.165",
+      "doiKey": "10.4028/www.scientific.net/msf.792.165",
+      "title": "A Family of Ultra-Thin, Octagonal Shaped Microwave Absorbers for EMC Applications",
+      "date": "2014-08-11",
+      "year": 2014,
+      "citedBy": 4,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Materials science forum",
+      "url": "https://doi.org/10.4028/www.scientific.net/msf.792.165",
+      "authors": [
+        "Theofano M. Kollatou",
+        "Stylianos D. Asimonis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2331896175",
+      "doi": "https://doi.org/10.1109/embc.2014.6944704",
+      "doiKey": "10.1109/embc.2014.6944704",
+      "title": "Dual patch antenna sensor for pneumothorax diagnosis: Sensitivity and performance study",
+      "date": "2014-08-01",
+      "year": 2014,
+      "citedBy": 7,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+      "url": "https://doi.org/10.1109/embc.2014.6944704",
+      "authors": [
+        "Maria I. Christopoulou",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2092423184",
+      "doi": "https://doi.org/10.1109/aps.2014.6904817",
+      "doiKey": "10.1109/aps.2014.6904817",
+      "title": "Performance of an implantable printed folded dipole antenna for biomedical wireless communication",
+      "date": "2014-07-01",
+      "year": 2014,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2014.6904817",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2088494824",
+      "doi": "https://doi.org/10.1016/j.photonics.2014.04.005",
+      "doiKey": "10.1016/j.photonics.2014.04.005",
+      "title": "Effective parameter extraction of 3D metamaterial arrays via first-principles homogenization theory",
+      "date": "2014-05-09",
+      "year": 2014,
+      "citedBy": 38,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Photonics and Nanostructures - Fundamentals and Applications",
+      "url": "https://doi.org/10.1016/j.photonics.2014.04.005",
+      "authors": [
+        "Theodosios D. Karamanos",
+        "Stylianos D. Asimonis",
+        "Alexandros I. Dimitriadis",
+        "Nikolaos V. Kantartzis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2122309188",
+      "doi": "https://doi.org/10.1109/eucap.2014.6902516",
+      "doiKey": "10.1109/eucap.2014.6902516",
+      "title": "Microwave analysis and experimentation for improved backscatter radio",
+      "date": "2014-04-01",
+      "year": 2014,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/eucap.2014.6902516",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Eleftherios Kampianakis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1984785902",
+      "doi": "https://doi.org/10.1109/eucap.2014.6902503",
+      "doiKey": "10.1109/eucap.2014.6902503",
+      "title": "Design of a novel compact printed folded dipole antenna for biomedical applications",
+      "date": "2014-04-01",
+      "year": 2014,
+      "citedBy": 16,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/eucap.2014.6902503",
+      "authors": [
+        "Sofia Bakogianni",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2087077743",
+      "doi": "https://doi.org/10.1109/tmag.2013.2283315",
+      "doiKey": "10.1109/tmag.2013.2283315",
+      "title": "Absorbing Surfaces Using EBG Structures",
+      "date": "2014-02-01",
+      "year": 2014,
+      "citedBy": 18,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Magnetics",
+      "url": "https://doi.org/10.1109/tmag.2013.2283315",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Theofano M. Kollatou",
+        "Traianos V. Yioultsis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4241313801",
+      "doi": "https://doi.org/10.4108/icst.mobihealth.2014.257410",
+      "doiKey": "10.4108/icst.mobihealth.2014.257410",
+      "title": "E-Field Distribution and Dosimetry of an Anatomical Human Body model, Inside Elevator cabin: Comparison between five different structures of elevator cabins",
+      "date": "2014-01-01",
+      "year": 2014,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Wireless Mobile Communication and Healthcare",
+      "url": "https://doi.org/10.4108/icst.mobihealth.2014.257410",
+      "authors": [
+        "Ioanna Karatsi",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2064506401",
+      "doi": "https://doi.org/10.1109/rws.2014.6830123",
+      "doiKey": "10.1109/rws.2014.6830123",
+      "title": "Energy harvesting with a low-cost and high efficiency rectenna for low-power input",
+      "date": "2014-01-01",
+      "year": 2014,
+      "citedBy": 35,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE Radio and Wireless Symposium (RWS)",
+      "url": "https://doi.org/10.1109/rws.2014.6830123",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1991937143",
+      "doi": "https://doi.org/10.1109/wisnet.2014.6825506",
+      "doiKey": "10.1109/wisnet.2014.6825506",
+      "title": "Network demonstration of low-cost and ultra-low-power environmental sensing with analog backscatter",
+      "date": "2014-01-01",
+      "year": 2014,
+      "citedBy": 7,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "IEEE Topical Conference on Wireless Sensors and Sensor Networks (WiSNeT)",
+      "url": "https://doi.org/10.1109/wisnet.2014.6825506",
+      "authors": [
+        "Eleftherios Kampianakis",
+        "Stylianos D. Asimonis",
+        "Aggelos Anastasiou Bletsas"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2023318414",
+      "doi": "https://doi.org/10.1007/s00339-013-8071-y",
+      "doiKey": "10.1007/s00339-013-8071-y",
+      "title": "Multi-band, highly absorbing, microwave metamaterial structures",
+      "date": "2013-11-16",
+      "year": 2013,
+      "citedBy": 61,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Applied Physics A",
+      "url": "https://doi.org/10.1007/s00339-013-8071-y",
+      "authors": [
+        "Theofano M. Kollatou",
+        "Alexandros I. Dimitriadis",
+        "Stylianos D. Asimonis",
+        "Nikolaos V. Kantartzis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4230278166",
+      "doi": "https://doi.org/10.1109/metamaterials.2013.6809119",
+      "doiKey": "10.1109/metamaterials.2013.6809119",
+      "title": "First-principles parameter retrieval of complex single-negative bulk metamaterials",
+      "date": "2013-09-01",
+      "year": 2013,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Congress on Advanced Electromagnetic Materials in Microwaves and Optics",
+      "url": "https://doi.org/10.1109/metamaterials.2013.6809119",
+      "authors": [
+        "Theodosios D. Karamanos",
+        "Stylianos D. Asimonis",
+        "Alexandros I. Dimitriadis",
+        "Nikolaos V. Kantartzis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2026002364",
+      "doi": "https://doi.org/10.1109/metamaterials.2013.6809058",
+      "doiKey": "10.1109/metamaterials.2013.6809058",
+      "title": "First-principles parameter retrieval of complex single-negative bulk metamaterials",
+      "date": "2013-09-01",
+      "year": 2013,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Congress on Advanced Electromagnetic Materials in Microwaves and Optics",
+      "url": "https://doi.org/10.1109/metamaterials.2013.6809058",
+      "authors": [
+        "Theodosios D. Karamanos",
+        "Stylianos D. Asimonis",
+        "Alexandros I. Dimitriadis",
+        "Nikolaos V. Kantartzis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086023922",
+      "doi": "https://doi.org/10.1109/aps.2013.6711684",
+      "doiKey": "10.1109/aps.2013.6711684",
+      "title": "Design requirements of microwave sensor for pneumothorax diagnosis",
+      "date": "2013-07-01",
+      "year": 2013,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2013.6711684",
+      "authors": [
+        "Maria I. Christopoulou",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2082970829",
+      "doi": "https://doi.org/10.1109/aps.2013.6711638",
+      "doiKey": "10.1109/aps.2013.6711638",
+      "title": "Realizing non-Foster circuits for antennas",
+      "date": "2013-07-01",
+      "year": 2013,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2013.6711638",
+      "authors": [
+        "Spyros Stefanopoulos",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2168536598",
+      "doi": "https://doi.org/10.2528/pier12123106",
+      "doiKey": "10.2528/pier12123106",
+      "title": "A FAMILY OF ULTRA-THIN, POLARIZATION-INSENSITIVE, MULTI-BAND, HIGHLY ABSORBING METAMATERIAL STRUCTURES",
+      "date": "2013-01-01",
+      "year": 2013,
+      "citedBy": 59,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Electromagnetic waves",
+      "url": "https://doi.org/10.2528/pier12123106",
+      "authors": [
+        "Theofano M. Kollatou",
+        "Alexandros I. Dimitriadis",
+        "Stylianos D. Asimonis",
+        "Nikolaos V. Kantartzis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2059274225",
+      "doi": "https://doi.org/10.1109/emceurope.2012.6396681",
+      "doiKey": "10.1109/emceurope.2012.6396681",
+      "title": "Mutual coupling reduction in MIMO antennas at 5.6 GHz (WiMAX) based on an proposed uniplanar easily fabricated structure",
+      "date": "2012-09-01",
+      "year": 2012,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Symposium on Electromagnetic Compatibility - EMC Europe (EMC Europe)",
+      "url": "https://doi.org/10.1109/emceurope.2012.6396681",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Traianos V. Yioultsis",
+        "Melika Hinaje",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2032802518",
+      "doi": "https://doi.org/10.1109/tap.2012.2210178",
+      "doiKey": "10.1109/tap.2012.2210178",
+      "title": "Design and Optimization of Uniplanar EBG Structures for Low Profile Antenna Applications and Mutual Coupling Reduction",
+      "date": "2012-07-24",
+      "year": 2012,
+      "citedBy": 119,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/tap.2012.2210178",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Traianos V. Yioultsis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2069204403",
+      "doi": "https://doi.org/10.1109/aps.2012.6348831",
+      "doiKey": "10.1109/aps.2012.6348831",
+      "title": "Stability and implementation of Non-Foster circuits for antennas",
+      "date": "2012-07-01",
+      "year": 2012,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2012.6348831",
+      "authors": [
+        "Stavros Koulouridis",
+        "Spyros Stefanopoulos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2066560189",
+      "doi": "https://doi.org/10.1109/aps.2012.6349399",
+      "doiKey": "10.1109/aps.2012.6349399",
+      "title": "Properties of CNT array scatterers as a function of frequency",
+      "date": "2012-07-01",
+      "year": 2012,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2012.6349399",
+      "authors": [
+        "Apostolos I. Sotiropoulos",
+        "Stavros Koulouridis",
+        "Hristos T. Anastassiu"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2043856558",
+      "doi": "https://doi.org/10.1109/eucap.2012.6206500",
+      "doiKey": "10.1109/eucap.2012.6206500",
+      "title": "A novel non-Foster broadband patch antenna",
+      "date": "2012-03-01",
+      "year": 2012,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/eucap.2012.6206500",
+      "authors": [
+        "Stavros Koulouridis",
+        "Spyros Stefanopoulos"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1970056689",
+      "doi": "https://doi.org/10.1109/eucap.2012.6206319",
+      "doiKey": "10.1109/eucap.2012.6206319",
+      "title": "Medical implants design. Issues and requirements",
+      "date": "2012-03-01",
+      "year": 2012,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/eucap.2012.6206319",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1549143956",
+      "doi": "https://doi.org/10.3233/jae-2012-1519",
+      "doiKey": "10.3233/jae-2012-1519",
+      "title": "Design and optimization of uniplanar EBG structures",
+      "date": "2012-02-01",
+      "year": 2012,
+      "citedBy": 3,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "International Journal of Applied Electromagnetics and Mechanics",
+      "url": "https://doi.org/10.3233/jae-2012-1519",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Traianos V. Yioultsis",
+        "Ioannis T. Rekanos",
+        "Emmanouil E. Kriezis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2007784841",
+      "doi": "https://doi.org/10.1109/tmag.2011.2173558",
+      "doiKey": "10.1109/tmag.2011.2173558",
+      "title": "A Spectrally-Accurate FVTD Technique for Complicated Amplification and Reconfigurable Filtering EMC Devices",
+      "date": "2012-01-31",
+      "year": 2012,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Magnetics",
+      "url": "https://doi.org/10.1109/tmag.2011.2173558",
+      "authors": [
+        "Nikolaos V. Kantartzis",
+        "Stylianos D. Asimonis",
+        "Antonios X. Lalas",
+        "Jonathan Scott",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1992909489",
+      "doi": "https://doi.org/10.1109/tmag.2011.2172680",
+      "doiKey": "10.1109/tmag.2011.2172680",
+      "title": "Computational Investigation and Design of Planar EBG Structures for Coupling Reduction in Antenna Applications",
+      "date": "2012-01-31",
+      "year": 2012,
+      "citedBy": 74,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Magnetics",
+      "url": "https://doi.org/10.1109/tmag.2011.2172680",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Traianos V. Yioultsis",
+        "Christos S. Antonopoulos"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1978419641",
+      "doi": "https://doi.org/10.1109/temc.2011.2179940",
+      "doiKey": "10.1109/temc.2011.2179940",
+      "title": "Scattering Properties of Carbon Nanotube Arrays",
+      "date": "2012-01-31",
+      "year": 2012,
+      "citedBy": 8,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Electromagnetic Compatibility",
+      "url": "https://doi.org/10.1109/temc.2011.2179940",
+      "authors": [
+        "Apostolos I. Sotiropoulos",
+        "Ioannis-Gerasimos Plegas",
+        "Stavros Koulouridis",
+        "Hristos T. Anastassiu"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2264646275",
+      "doi": "https://doi.org/10.1007/978-3-642-29734-2_55",
+      "doiKey": "10.1007/978-3-642-29734-2_55",
+      "title": "Body Absorbed Radiation and Design Issues for Wearable Antennas and Sensors",
+      "date": "2012-01-01",
+      "year": 2012,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "url": "https://doi.org/10.1007/978-3-642-29734-2_55",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2140034516",
+      "doi": "https://doi.org/10.1002/mop.26316",
+      "doiKey": "10.1002/mop.26316",
+      "title": "Reconfigurable bowtie electromagnetic bandgap‐based microwave filters",
+      "date": "2011-08-19",
+      "year": 2011,
+      "citedBy": 1,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Microwave and Optical Technology Letters",
+      "url": "https://doi.org/10.1002/mop.26316",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Antonios X. Lalas",
+        "Nikolaos V. Kantartzis",
+        "Traianos V. Yioultsis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2154082602",
+      "doi": "https://doi.org/10.1109/aps.2011.5996886",
+      "doiKey": "10.1109/aps.2011.5996886",
+      "title": "Non-Foster design for antennas",
+      "date": "2011-07-01",
+      "year": 2011,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2011.5996886",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1977638521",
+      "doi": "https://doi.org/10.1049/iet-spr.2009.0267",
+      "doiKey": "10.1049/iet-spr.2009.0267",
+      "title": "Improved parametric families of intersymbol interference-free Nyquist pulses using inner and outer functions",
+      "date": "2011-04-15",
+      "year": 2011,
+      "citedBy": 30,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IET Signal Processing",
+      "url": "https://doi.org/10.1049/iet-spr.2009.0267",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou",
+        "George K. Karagiannidis",
+        "Josef A. Nossek"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2607099398",
+      "doi": null,
+      "doiKey": "",
+      "title": "Miniaturization of Conical Helical Antenna via Optimized Coiling",
+      "date": "2011-01-01",
+      "year": 2011,
+      "citedBy": 7,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "",
+      "url": "https://openalex.org/W2607099398",
+      "authors": [
+        "T. K. Peng",
+        "Stavros Koulouridis",
+        "John L. Volakis",
+        "J. C. Liu",
+        "Wenyi Shao",
+        "B. Z. Wang",
+        "Arash Montazeri",
+        "Mohamed H. Bakr",
+        "Y. M. Haddara",
+        "Manuel Arrebola",
+        "E. R. Carrasco",
+        "Jose Antonio Encinar",
+        "Grant Andrew Ellis",
+        "Ahmet Serdar Türk",
+        "Ozan Yurduseven",
+        "Mahdieh Bozorgi",
+        "Ahad Tavakoli",
+        "Z. Liu",
+        "J. Chen",
+        "R. Chen",
+        "Slawomir Marcin Koziel",
+        "Khair Ayman Al Shamaileh",
+        "Abdullah Mazen Qaroot",
+        "Nihad Dib",
+        "Abdel Fattah Sheta"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2039904536",
+      "doi": null,
+      "doiKey": "",
+      "title": "Non - foster circuitry design for antennas",
+      "date": "2011-01-01",
+      "year": 2011,
+      "citedBy": 16,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "European Conference on Antennas and Propagation",
+      "url": "https://openalex.org/W2039904536",
+      "authors": [
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1429205277",
+      "doi": "https://doi.org/10.1007/978-3-642-20865-2_17",
+      "doiKey": "10.1007/978-3-642-20865-2_17",
+      "title": "Design of a Novel Miniaturized Implantable PIFA for Biomedical Telemetry",
+      "date": "2011-01-01",
+      "year": 2011,
+      "citedBy": 29,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "url": "https://doi.org/10.1007/978-3-642-20865-2_17",
+      "authors": [
+        "Asimina Kiourti",
+        "Maria I. Christopoulou",
+        "Stavros Koulouridis",
+        "Konstantina S. Nikita"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2116990131",
+      "doi": "https://doi.org/10.1109/ictel.2010.5478748",
+      "doiKey": "10.1109/ictel.2010.5478748",
+      "title": "Optimized “better than” raised-cosine pulse for reduced ICI in OFDM systems",
+      "date": "2010-01-01",
+      "year": 2010,
+      "citedBy": 15,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "",
+      "url": "https://doi.org/10.1109/ictel.2010.5478748",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou",
+        "George K. Karagiannidis",
+        "Josef A. Nossek"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2121303772",
+      "doi": "https://doi.org/10.1109/icc.2009.5199301",
+      "doiKey": "10.1109/icc.2009.5199301",
+      "title": "Parametric Construction of Improved Nyquist Filters Based on Inner and Outer Functions",
+      "date": "2009-06-01",
+      "year": 2009,
+      "citedBy": 18,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "International Conference on Communications",
+      "url": "https://doi.org/10.1109/icc.2009.5199301",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou",
+        "George K. Karagiannidis",
+        "Josef A. Nossek"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2119954673",
+      "doi": "https://doi.org/10.1109/aps.2009.5172012",
+      "doiKey": "10.1109/aps.2009.5172012",
+      "title": "Multilayer printing on PDMS-ceramic composites for RF integration and packaging",
+      "date": "2009-06-01",
+      "year": 2009,
+      "citedBy": 13,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2009.5172012",
+      "authors": [
+        "Elif Apaydin",
+        "Yijun Zhou",
+        "Stavros Koulouridis",
+        "John L. Volakis",
+        "Derek J. Hansford"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2117614611",
+      "doi": "https://doi.org/10.1109/aps.2009.5171936",
+      "doiKey": "10.1109/aps.2009.5171936",
+      "title": "Non-foster circuits for small broadband antennas",
+      "date": "2009-06-01",
+      "year": 2009,
+      "citedBy": 24,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2009.5171936",
+      "authors": [
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152117144",
+      "doi": "https://doi.org/10.2528/pier09031305",
+      "doiKey": "10.2528/pier09031305",
+      "title": "PARAMETRIC STUDY OF POWER ABSORPTION PATTERNS INDUCED IN ADULT AND CHILD HEAD MODELS BY SMALL HELICAL ANTENNAS",
+      "date": "2009-01-01",
+      "year": 2009,
+      "citedBy": 24,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Electromagnetic waves",
+      "url": "https://doi.org/10.2528/pier09031305",
+      "authors": [
+        "Maria Christopoulou",
+        "Stavros Koulouridis",
+        "Konstantina S. Nikita"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2135396187",
+      "doi": "https://doi.org/10.1109/lawp.2008.2001232",
+      "doiKey": "10.1109/lawp.2008.2001232",
+      "title": "A Novel Planar Conformal Antenna Designed With Splines",
+      "date": "2009-01-01",
+      "year": 2009,
+      "citedBy": 18,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2008.2001232",
+      "authors": [
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152904766",
+      "doi": "https://doi.org/10.1109/lcomm.2008.081117",
+      "doiKey": "10.1109/lcomm.2008.081117",
+      "title": "Two-parameter Nyquist pulses with better performance",
+      "date": "2008-11-01",
+      "year": 2008,
+      "citedBy": 44,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Communications Letters",
+      "url": "https://doi.org/10.1109/lcomm.2008.081117",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Michail Matthaiou",
+        "George K. Karagiannidis"
+      ],
+      "faculty": [
+        "asimonis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2140357413",
+      "doi": "https://doi.org/10.1109/aps.2008.4619581",
+      "doiKey": "10.1109/aps.2008.4619581",
+      "title": "Patterned metal printing on pliable composites for RF design",
+      "date": "2008-07-01",
+      "year": 2008,
+      "citedBy": 1,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2008.4619581",
+      "authors": [
+        "Elif Apaydin",
+        "Yijun Zhou",
+        "Derek J. Hansford",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2136066912",
+      "doi": "https://doi.org/10.1109/aps.2008.4619725",
+      "doiKey": "10.1109/aps.2008.4619725",
+      "title": "High conductivity printing on polymer-ceramic composites",
+      "date": "2008-07-01",
+      "year": 2008,
+      "citedBy": 2,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2008.4619725",
+      "authors": [
+        "Yijun Zhou",
+        "E. Apaydin",
+        "Stavros Koulouridis",
+        "Y. Bayram",
+        "Derek J. Hansford",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2115272245",
+      "doi": "https://doi.org/10.1109/aps.2008.4619331",
+      "doiKey": "10.1109/aps.2008.4619331",
+      "title": "Antenna minimization with active and passive matching circuits",
+      "date": "2008-07-01",
+      "year": 2008,
+      "citedBy": 9,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2008.4619331",
+      "authors": [
+        "Stavros Koulouridis",
+        "Matilda Livadaru",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2108746686",
+      "doi": "https://doi.org/10.1109/aps.2008.4619972",
+      "doiKey": "10.1109/aps.2008.4619972",
+      "title": "Characterization of low-loss magnetodielectric composites for antenna size reduction",
+      "date": "2008-07-01",
+      "year": 2008,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2008.4619972",
+      "authors": [
+        "Ioannis Tzanidis",
+        "Stavros Koulouridis",
+        "Kubilay Sertel",
+        "Derek J. Hansford",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2165007669",
+      "doi": "https://doi.org/10.1109/lawp.2008.922312",
+      "doiKey": "10.1109/lawp.2008.922312",
+      "title": "L-Band Circularly Polarized Small Aperture Thin Textured Patch Antenna",
+      "date": "2008-01-01",
+      "year": 2008,
+      "citedBy": 6,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2008.922312",
+      "authors": [
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2148817052",
+      "doi": "https://doi.org/10.1557/proc-1078-m13-01",
+      "doiKey": "10.1557/proc-1078-m13-01",
+      "title": "Printing of Patterned Copper on Pliable, Microtextured PDMS/Ceramic Composites",
+      "date": "2008-01-01",
+      "year": 2008,
+      "citedBy": 3,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "MRS Proceedings",
+      "url": "https://doi.org/10.1557/proc-1078-m13-01",
+      "authors": [
+        "Elif Apaydin",
+        "Yijun Zhou",
+        "Derek J. Hansford",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2171019731",
+      "doi": "https://doi.org/10.1109/aps.2007.4395416",
+      "doiKey": "10.1109/aps.2007.4395416",
+      "title": "Miniature VHF/UHF conformal spirals with inductive and ferrite loading",
+      "date": "2007-06-01",
+      "year": 2007,
+      "citedBy": 10,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2007.4395416",
+      "authors": [
+        "John L. Volakis",
+        "C-C Chen",
+        "John W. Halloran",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152021391",
+      "doi": "https://doi.org/10.1109/aps.2007.4396614",
+      "doiKey": "10.1109/aps.2007.4396614",
+      "title": "Minimization of flare dipole via shape optimization and matching circuits",
+      "date": "2007-06-01",
+      "year": 2007,
+      "citedBy": 9,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2007.4396614",
+      "authors": [
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2130832936",
+      "doi": "https://doi.org/10.1109/aps.2007.4395849",
+      "doiKey": "10.1109/aps.2007.4395849",
+      "title": "Integrated RF circuits design and packaging in high contrast ceramic-polymer composites",
+      "date": "2007-06-01",
+      "year": 2007,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2007.4395849",
+      "authors": [
+        "Elif Apaydin",
+        "Derek J. Hansford",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2114495496",
+      "doi": "https://doi.org/10.1109/aps.2007.4396377",
+      "doiKey": "10.1109/aps.2007.4396377",
+      "title": "Novel textured, small aperture, thin patch for L-band satellite communications",
+      "date": "2007-06-01",
+      "year": 2007,
+      "citedBy": 3,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2007.4396377",
+      "authors": [
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2128526226",
+      "doi": "https://doi.org/10.1109/tap.2007.891551",
+      "doiKey": "10.1109/tap.2007.891551",
+      "title": "Multiobjective Optimal Antenna Design Based on Volumetric Material Optimization",
+      "date": "2007-03-01",
+      "year": 2007,
+      "citedBy": 60,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Antennas and Propagation",
+      "url": "https://doi.org/10.1109/tap.2007.891551",
+      "authors": [
+        "Stavros Koulouridis",
+        "Dimitris Psychoudakis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2163087934",
+      "doi": "https://doi.org/10.1109/tmtt.2006.885887",
+      "doiKey": "10.1109/tmtt.2006.885887",
+      "title": "Polymer–Ceramic Composites for Microwave Applications: Fabrication and Performance Assessment",
+      "date": "2006-12-01",
+      "year": 2006,
+      "citedBy": 204,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "url": "https://doi.org/10.1109/tmtt.2006.885887",
+      "authors": [
+        "Stavros Koulouridis",
+        "Güllü Kızıltaş",
+        "Yijun Zhou",
+        "Derek J. Hansford",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4301202539",
+      "doi": "https://doi.org/10.1007/978-3-031-01694-3_6",
+      "doiKey": "10.1007/978-3-031-01694-3_6",
+      "title": "Antenna Design and Optimization Using FE-BI Methods",
+      "date": "2006-01-01",
+      "year": 2006,
+      "citedBy": 0,
+      "type": "book-chapter",
+      "typeLabel": "Book chapter",
+      "venue": "Synthesis lectures on computational electromagnetics",
+      "url": "https://doi.org/10.1007/978-3-031-01694-3_6",
+      "authors": [
+        "Güllü Kızıltaş",
+        "Stavros Koulouridis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2159102246",
+      "doi": "https://doi.org/10.1109/aps.2006.1711637",
+      "doiKey": "10.1109/aps.2006.1711637",
+      "title": "Magneto-Dielectric Antenna Designs using Material and Metallic Genetic Algorithm Optimization",
+      "date": "2006-01-01",
+      "year": 2006,
+      "citedBy": 4,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2006.1711637",
+      "authors": [
+        "Dimitris Psychoudakis",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099338266",
+      "doi": "https://doi.org/10.1109/lawp.2005.863613",
+      "doiKey": "10.1109/lawp.2005.863613",
+      "title": "A Novel Reflective Surface for an UHF Spiral Antenna",
+      "date": "2006-01-01",
+      "year": 2006,
+      "citedBy": 54,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2005.863613",
+      "authors": [
+        "Brad A. Kramer",
+        "Stavros Koulouridis",
+        "Chi‐Chih Chen",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2020519135",
+      "doi": "https://doi.org/10.1109/aps.2006.1711634",
+      "doiKey": "10.1109/aps.2006.1711634",
+      "title": "Multifrequency Metallo-Material Antenna Optimization",
+      "date": "2006-01-01",
+      "year": 2006,
+      "citedBy": 0,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2006.1711634",
+      "authors": [
+        "Stavros Koulouridis",
+        "Dimitris Psychoudakis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1981060912",
+      "doi": "https://doi.org/10.1109/lawp.2006.875282",
+      "doiKey": "10.1109/lawp.2006.875282",
+      "title": "A Novel 1.5 $^primeprime$ Quadruple Antenna for Tri-Band GPS Applications",
+      "date": "2006-01-01",
+      "year": 2006,
+      "citedBy": 37,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Antennas and Wireless Propagation Letters",
+      "url": "https://doi.org/10.1109/lawp.2006.875282",
+      "authors": [
+        "Yijun Zhou",
+        "Stavros Koulouridis",
+        "Güllü Kızıltaş",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1587147985",
+      "doi": "https://doi.org/10.1109/aps.2005.1552397",
+      "doiKey": "10.1109/aps.2005.1552397",
+      "title": "A Miniature Four-Arm Antenna for Tri-band GPS Applications",
+      "date": "2005-12-13",
+      "year": 2005,
+      "citedBy": 6,
+      "type": "conference-paper",
+      "typeLabel": "Conference paper",
+      "venue": "Digest - IEEE Antennas and Propagation Society. International Symposium",
+      "url": "https://doi.org/10.1109/aps.2005.1552397",
+      "authors": [
+        "Yijun Zhou",
+        "Güllü Kızıltaş",
+        "Stavros Koulouridis",
+        "John L. Volakis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2004433671",
+      "doi": "https://doi.org/10.1007/s10669-005-4287-5",
+      "doiKey": "10.1007/s10669-005-4287-5",
+      "title": "Comparative Assessment of Power Absorption in Heads of Adults and Children Exposed to the Radiation of Cellular Phones at 1800 MHz",
+      "date": "2005-12-01",
+      "year": 2005,
+      "citedBy": 4,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Environment Systems & Decisions",
+      "url": "https://doi.org/10.1007/s10669-005-4287-5",
+      "authors": [
+        "Stavros Koulouridis",
+        "Maria Christopoulou",
+        "Konstantina S. Nikita"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099858907",
+      "doi": "https://doi.org/10.1109/temc.2004.823612",
+      "doiKey": "10.1109/temc.2004.823612",
+      "title": "Study of the Coupling Between Human Head and Cellular Phone Helical Antennas",
+      "date": "2004-02-01",
+      "year": 2004,
+      "citedBy": 80,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Electromagnetic Compatibility",
+      "url": "https://doi.org/10.1109/temc.2004.823612",
+      "authors": [
+        "Stavros Koulouridis",
+        "Konstantina S. Nikita"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2263277199",
+      "doi": null,
+      "doiKey": "",
+      "title": "Personal Dosimetry Of Cellular Phone Linear And Helical Antennas ForAdults And Children",
+      "date": "2003-08-11",
+      "year": 2003,
+      "citedBy": 0,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "WIT transactions on engineering sciences",
+      "url": "https://openalex.org/W2263277199",
+      "authors": [
+        "Stavros Koulouridis",
+        "Konstantina S. Nikita"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2125057192",
+      "doi": "https://doi.org/10.1109/aem.2000.943202",
+      "doiKey": "10.1109/aem.2000.943202",
+      "title": "Analysis of the interaction between a layered spherical human head model and a helical dipole",
+      "date": "2002-11-11",
+      "year": 2002,
+      "citedBy": 0,
+      "type": "conference-abstract",
+      "typeLabel": "Conference abstract",
+      "venue": "Trans Black Sea Region Symposium on Applied Electromagnetism",
+      "url": "https://doi.org/10.1109/aem.2000.943202",
+      "authors": [
+        "Konstantina S. Nikita",
+        "G.S. Starnatakos",
+        "Stavros Koulouridis",
+        "Nikolaos K. Uzunoglu"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2095047466",
+      "doi": "https://doi.org/10.1080/13102818.2000.10819071",
+      "doiKey": "10.1080/13102818.2000.10819071",
+      "title": "Tikhonov Regularization Techniques in Simulated Brain Electrical Tomography",
+      "date": "2000-01-01",
+      "year": 2000,
+      "citedBy": 12,
+      "type": "article",
+      "typeLabel": "Journal article",
+      "venue": "Biotechnology & Biotechnological Equipment",
+      "url": "https://doi.org/10.1080/13102818.2000.10819071",
+      "authors": [
+        "Errikos-Chaim Ventouras",
+        "Charalabos Papageorgiou",
+        "Nikolaos K. Uzunoglu",
+        "Stavros Koulouridis",
+        "Andreas D. Rabavilas",
+        "C. Stefanis"
+      ],
+      "faculty": [
+        "koulouridis"
+      ]
+    }
+  ]
+}
