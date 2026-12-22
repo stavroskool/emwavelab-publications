@@ -7,6 +7,12 @@ Independent example that generates one combined, reverse-chronological publicati
 
 The existing personal homepage repository is not used or modified.
 
+## Live examples
+
+- GitHub Pages: https://stavroskool.github.io/emwavelab-publications/
+- Lab WordPress page: https://www.ece.upatras.gr/emwavelab-publications/
+- Repository: https://github.com/stavroskool/emwavelab-publications
+
 ## Sources and author IDs
 
 - Stavros Koulouridis: OpenAlex `A5080284284`, ORCID `0000-0002-6102-7798`
