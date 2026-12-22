@@ -73,6 +73,10 @@ WordPress multisite can restrict an account to the lab site. Restricting access 
 ## Content policy
 
 - Combined publication list only; no separate journal/conference lists.
+- Citation counts are shown only when greater than zero; zero-citation text is omitted.
+- Faculty names are available in the filter but are not repeated beneath each publication.
+- Type-only hashtags are used: `#journal`, `#conference`, `#preprint`, and `#book-chapter`.
+- Linked year placemarks are provided in both presentations; on desktop GitHub Pages they remain with the sticky filter controls.
 - Full PhD records are useful and can be added later per faculty member.
 - Undergraduate diploma theses should be selected examples rather than a large automatic list.
 - Broader personal content remains on each faculty member's own homepage or university profile.
