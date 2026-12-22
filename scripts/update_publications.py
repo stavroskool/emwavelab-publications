@@ -237,7 +237,7 @@ def render_page(dataset):
 def render_wordpress(dataset):
     publications = dataset["publications"]
     parts = [
-        '<div style="color:#17323d;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Arial,sans-serif;line-height:1.55;">',
+        '<div style="width:min(1120px,calc(100% - 40px));margin:0 auto;padding:30px 0;color:#17323d;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Arial,sans-serif;line-height:1.55;">',
         '<div style="margin-bottom:20px;"><h1 style="margin:0 0 10px;color:#073b4c;font-size:36px;">Research publications</h1>',
         f'<p style="margin:0;color:#5c7079;font-size:14px;">Combined scholarly output of EMWaveLab faculty · {len(publications)} publications · Source: <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer" style="color:#008ca8;">OpenAlex</a> · Updated {dataset["retrievedAt"][:10]}</p></div>',
     ]

@@ -39,7 +39,7 @@ Scheduled workflows can be delayed. Public-repository schedules can be disabled 
 
 ## WordPress publication
 
-The target is existing page post `10995` (`EMwavelab Publications`). The generated builder uses the tested GoodLayers wrapper and one inline-styled text box. Page options are maintained separately.
+The target is existing page post `10995` (`EMwavelab Publications`). The generated builder uses the tested GoodLayers wrapper and one inline-styled text box inside a centered 1120-pixel container. Page options are maintained separately in `wordpress/publications-page-options.json`; the generic theme page-title banner is disabled while the lab header/menu remains active.
 
 Use the Page Builder save endpoint documented in the shared `EDITING_GUIDE.md`, replacing:
 
