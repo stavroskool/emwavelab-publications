@@ -55,6 +55,10 @@ post_id: '10995'
 
 The `value` is the array from `wordpress/publications-page-builder.json`. Always back up the current builder first and verify the public page after saving. The original Publications page is record `10995` in `../backups/2026-12-22/wordpress-pages-raw-2026-12-22.json` within the shared project folder.
 
+## Long-term hosting
+
+GitHub Pages is an interim example only. The target is monthly OpenAlex retrieval by a university-scheduled script, publishing directly into WordPress. No Google Scholar integration or permanent public GitHub Pages dependency is required. The public example can be retired after the native workflow is approved and verified, subject to a separate user decision.
+
 ## WordPress API and security
 
 API access can publish generated content automatically when the account has sufficient capabilities. The API does not bypass the account's existing permissions.
@@ -77,6 +81,7 @@ WordPress multisite can restrict an account to the lab site. Restricting access 
 - Faculty names are available in the filter but are not repeated beneath each publication.
 - Type-only hashtags are used: `#journal`, `#conference`, `#preprint`, and `#book-chapter`.
 - Linked year placemarks are provided in both presentations; on desktop GitHub Pages they remain with the sticky filter controls.
+- Every presentation includes an accessible fixed back-to-top anchor. Page Builder uses `#emw-page-top`; GitHub Pages uses `#top`. The button works without JavaScript and avoids the university chat widget.
 - Full PhD records are useful and can be added later per faculty member.
 - Undergraduate diploma theses should be selected examples rather than a large automatic list.
 - Broader personal content remains on each faculty member's own homepage or university profile.
